@@ -3,7 +3,7 @@
 Every source, grouped by category: what it's for and how it did on the last run.
 This file is rewritten automatically after each run. To add or remove a source, edit `sources.json` in this folder.
 
-**Last run:** 2026-11-24 10:51 UTC · **Scanned automatically:** 36 of 37 working · **Check manually:** 12
+**Last run:** 2026-11-24 11:28 UTC · **Scanned automatically:** 40 of 41 working · **Check manually:** 10
 
 ## Artificial Intelligence
 
@@ -23,7 +23,7 @@ This file is rewritten automatically after each run. To add or remove a source, 
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-11-24 | 0 |
+| 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-11-24 | 1 |
 | 11 | [The New Stack](https://thenewstack.io/) | Cloud-native, platform engineering and AI infra | 🟢 working | 26 | 2026-11-23 | 0 |
 | 12 | [Martin Fowler](https://martinfowler.com/) | Architecture, modernization and refactoring | 🟢 working | 30 | 2026-11-20 | 0 |
 | 13 | [The Pragmatic Engineer](https://blog.pragmaticengineer.com/) | How engineering teams build and ship | 🟢 working | 15 | 2026-11-19 | 0 |
@@ -57,66 +57,68 @@ This file is rewritten automatically after each run. To add or remove a source, 
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 29 | [McKinsey QuantumBlack Insights](https://www.mckinsey.com/capabilities/quantumblack/our-insights) | Enterprise AI adoption surveys and data for CEO-level proof | 🟢 working · on-topic stories only | 19 |  | 12 |
+| 29 | [McKinsey QuantumBlack Insights](https://www.mckinsey.com/capabilities/quantumblack/our-insights) | Enterprise AI adoption surveys and data for CEO-level proof | 🟢 working · on-topic stories only | 19 |  | 0 |
 | 30 | [MIT Sloan Management Review](https://sloanreview.mit.edu/) | Research-backed AI strategy for executives | 🟢 working · on-topic stories only | 6 | 2026-11-02 | 0 |
-| 31 | [Harvard Business Review](https://hbr.org/) | Executive view on AI, technology and transformation | 📌 check manually (no feed) |  |  |  |
-| 32 | [Gartner Newsroom](https://www.gartner.com/en/newsroom) | Dated forecasts and survey stats on AI and IT spending | 📌 check manually (no feed) |  |  |  |
-| 33 | [Deloitte AI Institute](https://www2.deloitte.com/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html) | State of AI in the enterprise reports | 🟡 feed returned no articles · on-topic stories only | 0 |  | 0 |
+| 31 | [Harvard Business Review](https://hbr.org/) | Executive view on AI, technology and transformation | 🔴 URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of  · on-topic stories only |  |  |  |
+| 32 | [Gartner Newsroom](https://www.gartner.com/en/newsroom) | Dated forecasts and survey stats on AI and IT spending (no public feed: open it yourself) | 📌 check manually (no feed) |  |  |  |
+| 33 | [Deloitte AI Institute](https://www2.deloitte.com/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html) | State of AI in the enterprise reports (no public feed: open it yourself) | 📌 check manually (no feed) |  |  |  |
 | 34 | [Menlo Ventures](https://menlovc.com/perspective/) | State of enterprise generative AI market reports | 🟢 working · on-topic stories only | 3 | 2026-11-16 | 0 |
-| 35 | [a16z Enterprise](https://a16z.com/enterprise/) | Enterprise AI adoption and CIO surveys | 🟢 working · on-topic stories only | 1 | 2026-11-18 | 1 |
+| 35 | [a16z Enterprise](https://a16z.com/enterprise/) | Enterprise AI adoption and CIO surveys | 🟢 working · on-topic stories only | 1 | 2026-11-18 | 0 |
 | 36 | [Stanford AI Index](https://hai.stanford.edu/ai-index) | Annual AI index: adoption, cost and capability data | 🟢 working | 57 | 2026-11-16 | 0 |
 
 ## Industry: Healthtech (USA)
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 37 | [Healthcare IT News](https://www.healthcareitnews.com/) | AI and IT in US healthcare providers | 📌 check manually (no feed) |  |  |  |
-| 38 | [Fierce Healthcare](https://www.fiercehealthcare.com/) | US health system and health tech news | 📌 check manually (no feed) |  |  |  |
+| 37 | [Healthcare IT News](https://www.healthcareitnews.com/) | AI and IT in US healthcare providers (blocks automated scans: open it yourself) | 📌 check manually (no feed) |  |  |  |
+| 38 | [HIT Consultant](https://hitconsultant.net/) | US health IT, digital health and AI news | 🟢 working · on-topic stories only | 7 | 2026-11-23 | 7 |
+| 39 | [Fierce Healthcare](https://www.fiercehealthcare.com/) | US health system and health tech news | 🟢 working · on-topic stories only | 4 |  | 4 |
 
 ## Industry: Fintech (USA)
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 39 | [The Financial Brand](https://thefinancialbrand.com/) | AI and digital in US banking and fintech | 🟢 working · on-topic stories only | 302 | 2026-11-24 | 6 |
+| 40 | [The Financial Brand](https://thefinancialbrand.com/) | AI and digital in US banking and fintech | 🟢 working · on-topic stories only | 302 | 2026-11-24 | 0 |
 
 ## Industry: Fintech
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 40 | [Finextra](https://www.finextra.com/) | Global fintech and banking technology news | 📌 check manually (no feed) |  |  |  |
+| 41 | [Finextra](https://www.finextra.com/) | Global fintech and banking technology news | 🟢 working · on-topic stories only | 13 | 2027-01-19 | 9 |
 
 ## Industry: Edtech (USA)
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 41 | [EdSurge](https://www.edsurge.com/) | Edtech and AI in US education | 🟢 working · on-topic stories only | 24 | 2026-11-19 | 4 |
+| 42 | [EdSurge](https://www.edsurge.com/) | Edtech and AI in US education | 🟢 working · on-topic stories only | 24 | 2026-11-19 | 0 |
 
 ## Industry: Real estate (USA)
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 42 | [Propmodo](https://www.propmodo.com/) | Proptech and AI in commercial real estate | 🟢 working · on-topic stories only | 1 | 2026-11-20 | 1 |
-| 43 | [HousingWire](https://www.housingwire.com/) | US residential real estate and mortgage tech | 🟢 working · on-topic stories only | 2 | 2026-11-23 | 2 |
+| 43 | [Propmodo](https://www.propmodo.com/) | Proptech and AI in commercial real estate | 🟢 working · on-topic stories only | 1 | 2026-11-20 | 0 |
+| 44 | [HousingWire](https://www.housingwire.com/) | US residential real estate and mortgage tech | 🟢 working · on-topic stories only | 2 | 2026-11-23 | 0 |
 
 ## Industry: Event management
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 44 | [Skift Meetings](https://meetings.skift.com/) | Event industry technology and AI | 🟢 working · on-topic stories only | 1 | 2026-11-19 | 1 |
-| 45 | [BizBash](https://www.bizbash.com/) | Event planning and event tech (US) | 🟢 working (no matching stories in the feed right now) · on-topic stories only | 0 |  | 0 |
+| 45 | [Skift Meetings](https://meetings.skift.com/) | Event industry technology and AI | 🟢 working · on-topic stories only | 1 | 2026-11-19 | 0 |
+| 46 | [BizBash](https://www.bizbash.com/) | Event planning and event tech (US) | 🟢 working (no matching stories in the feed right now) · on-topic stories only | 0 |  | 0 |
 
 ## Quality engineering
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 46 | [Ministry of Testing](https://www.ministryoftesting.com/) | QA and test automation practice (AI-Powered QA Automation solution) | 📌 check manually (no feed) |  |  |  |
+| 47 | [Ministry of Testing](https://www.ministryoftesting.com/) | QA and test automation practice (AI-Powered QA Automation solution) (no public feed: open it yourself) | 📌 check manually (no feed) |  |  |  |
+| 48 | [Software Testing Magazine](https://www.softwaretestingmagazine.com/) | Software testing and QA automation news (AI-Powered QA Automation solution) | 🟢 working · on-topic stories only | 2 | 2026-11-16 | 0 |
 
 ## India (secondary)
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 47 | [Inc42](https://inc42.com/) | Indian startups: fintech, healthtech, edtech, SaaS | 🟢 working · on-topic stories only | 6 | 2026-11-24 | 6 |
-| 48 | [Analytics India Magazine](https://analyticsindiamag.com/) | AI adoption in Indian enterprises | 🟢 working | 50 | 2026-11-24 | 12 |
-| 49 | [MediaNama](https://www.medianama.com/) | Indian tech policy incl. DPDP and AI regulation | 🟢 working · on-topic stories only | 2 | 2026-11-24 | 2 |
+| 49 | [Inc42](https://inc42.com/) | Indian startups: fintech, healthtech, edtech, SaaS | 🟢 working · on-topic stories only | 7 | 2026-11-24 | 1 |
+| 50 | [Analytics India Magazine](https://analyticsindiamag.com/) | AI adoption in Indian enterprises | 🟢 working | 50 | 2026-11-24 | 1 |
+| 51 | [MediaNama](https://www.medianama.com/) | Indian tech policy incl. DPDP and AI regulation | 🟢 working · on-topic stories only | 3 | 2026-11-24 | 1 |
 
 **Status key:** 🟢 working · 🟡 reachable but no articles found (check the address or filter) · 🔴 failed (blocked, moved, or wrong address) · 📌 no feed, so open it yourself (dashboards, paid sites) · "AI stories only" = a general news site where only AI-related stories are kept
