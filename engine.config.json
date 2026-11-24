@@ -3,54 +3,74 @@
     "name": "Quokka Labs",
     "site": "https://quokkalabs.com",
     "site_name": "quokkalabs.com",
-    "tagline": "B2B SaaS growth",
+    "tagline": "AI-native engineering and solutions company",
     "handles": {
-      "linkedin": "",
-      "instagram": "",
+      "linkedin": "https://www.linkedin.com/in/meenakshi-mehta-digital-marketer/",
+      "instagram": "@quokkalabs",
       "x": "",
       "youtube": "",
-      "newsletter": "",
+      "newsletter": "LinkedIn newsletter (AI-native engineering)",
       "medium": ""
     }
   },
   "author": {
     "name": "Meenakshi Mehta",
-    "role_line": "Quokka Labs is an AI-native engineering and solutions company that helps startups and growing enterprises build, modernize, and scale digital products and business workflows using AI and technology.",
-    "bio": "Meenakshi Mehta Quokka Labs is an AI-native engineering and solutions company that helps startups and growing enterprises build, modernize, and scale digital products and business workflows using AI and technology. and writes at quokkalabs.com.",
-    "work_context": "Quokka Labs is an AI-native engineering and solutions company that helps startups and growing enterprises build, modernize, and scale digital products and business workflows using AI and technology.",
-    "confidential": []
+    "role_line": "Digital Marketing Manager at Quokka Labs, an AI-native engineering and solutions company",
+    "bio": "Meenakshi Mehta is the Digital Marketing Manager at Quokka Labs, an AI-native engineering and solutions company, and writes at quokkalabs.com.",
+    "work_context": "Quokka Labs is an AI-native engineering and solutions company. We help startups, enterprises and government institutions build, modernize and scale intelligent digital products.",
+    "confidential": [
+      "Never name competitor companies in any content",
+      "Never use price or cost language (cheaper, cost-effective, affordable, value for money)"
+    ]
   },
   "niche": {
-    "preset": "b2b-saas",
-    "summary": "How B2B software companies grow: product-led growth, sales, pricing, marketing and retention",
-    "audience": "SaaS founders, product managers, growth, marketing and sales leaders",
+    "preset": "blank",
+    "summary": "AI-native engineering: how companies build, modernize and secure AI-native products, across AI services, AI solutions and product engineering",
+    "audience": "CEOs, CTOs, Founders and VP Engineering at enterprises; Founders, CPOs and CTOs at Series A to C companies",
     "region": "",
     "language": "English",
+    "industries": [
+      "Healthtech",
+      "Fintech",
+      "Edtech",
+      "Event management",
+      "SaaS",
+      "Lifestyle",
+      "Real estate"
+    ],
     "pillars": [
       {
-        "name": "Product-led growth",
-        "covers": "Activation, onboarding, freemium and trials, product analytics"
+        "name": "Artificial Intelligence",
+        "covers": "Service pages: AI Strategy & Consulting, AI Workflow Automation, AI Development Services, Generative AI, Agentic AI Engineering, AI Governance & Security Services, ML & LLM Engineering",
+        "sub_pages": [
+          "AI Strategy & Consulting",
+          "AI Workflow Automation",
+          "AI Development Services",
+          "Generative AI",
+          "Agentic AI Engineering",
+          "AI Governance & Security Services",
+          "ML & LLM Engineering"
+        ]
       },
       {
-        "name": "Pricing & packaging",
-        "covers": "Pricing models, usage-based pricing, discounting, price increases"
+        "name": "Product Engineering",
+        "covers": "Service pages: Mobile App Development, Web App Development",
+        "sub_pages": [
+          "Mobile App Development",
+          "Web App Development"
+        ]
       },
       {
-        "name": "Sales & GTM",
-        "covers": "Outbound, sales-led motions, partnerships, ICP and positioning"
-      },
-      {
-        "name": "Marketing & demand",
-        "covers": "Demand gen, content, SEO, paid, events, brand"
-      },
-      {
-        "name": "Retention & expansion",
-        "covers": "Churn, NRR, customer success, expansion revenue"
+        "name": "Security & Governance",
+        "covers": "AI governance, AI security, compliance, responsible AI, prompt injection and data protection"
       }
     ],
     "out_of_scope": [
       "Consumer app news",
-      "Crypto and trading"
+      "Crypto and trading",
+      "Blockchain, NFT and Web3",
+      "AR/VR",
+      "IoT"
     ],
     "out_of_scope_goes_to": ""
   },
@@ -59,10 +79,12 @@
     "linkedin": true,
     "instagram": true,
     "facebook_mirror": false,
-    "youtube_shorts": false,
+    "youtube_shorts": true,
     "x": false,
     "medium": true,
-    "newsletter": true
+    "newsletter": true,
+    "reddit": true,
+    "indie_hackers": true
   },
   "cadence": {
     "timezone": "Asia/Kolkata",
@@ -72,14 +94,17 @@
     "instagram_per_day": 1,
     "times": {
       "analytics": "07:45",
-      "scan": "08:00",
-      "topic_list": "10:15",
-      "email": "11:00",
+      "scan": "08:30",
+      "topic_list": "09:15",
+      "email": "10:00",
       "seo_audit": "Mon 07:00"
-    }
+    },
+    "reddit_threads_per_week": 1,
+    "newsletter_per_week": 1,
+    "newsletter_channel": "LinkedIn newsletter"
   },
   "voice": {
-    "description": "Practical, clear and direct, proof-led; a practitioner explaining to a smart peer",
+    "description": "The Architect: warm in tone, cold in claims; solution-first; practical, clear and proof-led. Blog, Indie Hackers, Medium, Reddit, newsletter, Instagram and YouTube Shorts in the Quokka Labs brand voice; LinkedIn posts in Meenakshi Mehta's own voice. Full guide: brand/tone-guide.md",
     "banned_phrases": [
       "In today's fast-paced world",
       "delve",
@@ -92,12 +117,48 @@
       "seamless",
       "it's important to note",
       "In conclusion",
-      "let's dive in"
-    ]
+      "let's dive in",
+      "end-to-end",
+      "cheaper",
+      "cost-effective",
+      "affordable",
+      "value for money",
+      "robust",
+      "cutting-edge",
+      "next-generation",
+      "game-changing",
+      "revolutionary",
+      "best-in-class",
+      "world-class",
+      "supercharge",
+      "empower",
+      "disrupt",
+      "synergy",
+      "journey",
+      "magic",
+      "effortless",
+      "10x",
+      "one-stop shop",
+      "we do it all",
+      "no hype",
+      "beyond development",
+      "not a menu",
+      "share your requirements",
+      "as per your requirements",
+      "we can build anything",
+      "our developers",
+      "manpower",
+      "man-hours",
+      "resource augmentation",
+      "we operate your workflows",
+      "managed operations"
+    ],
+    "tone_guide": "brand/tone-guide.md"
   },
   "cta": {
-    "mid": "Read a related post on the site, or join the newsletter",
-    "end": "Subscribe to the weekly newsletter"
+    "mid": "Read a related Quokka Labs service page or case study",
+    "end": "Book an AI-Native Assessment",
+    "linkedin_personal": "Subscribe to the AI-native engineering newsletter"
   },
   "colors": {
     "ink": "#16161E",
@@ -106,25 +167,25 @@
   },
   "hashtags": {
     "A": [
-      "#saas",
-      "#b2b",
-      "#startups",
-      "#productledgrowth",
-      "#growth"
+      "#ainative",
+      "#aiengineering",
+      "#generativeai",
+      "#agenticai",
+      "#quokkalabs"
     ],
     "B": [
-      "#pricing",
-      "#gtm",
-      "#sales",
-      "#founders",
-      "#saasmarketing"
+      "#productengineering",
+      "#softwareengineering",
+      "#cloudengineering",
+      "#digitaltransformation",
+      "#cto"
     ],
     "C": [
-      "#customersuccess",
-      "#churn",
-      "#b2bmarketing",
-      "#plg",
-      "#revenue"
+      "#aigovernance",
+      "#aisecurity",
+      "#responsibleai",
+      "#enterpriseai",
+      "#llm"
     ]
   },
   "seo_audit": {
@@ -165,10 +226,5 @@
       "url_pattern": "/blog/{slug}/"
     }
   },
-  "config_version": 2,
-  "_setup": {
-    "mode": "quick",
-    "date": "2026-11-24",
-    "note": "Quick setup for Meenakshi. Re-run setup/init.py or ask Claude to fill in handles, voice, bio and channels."
-  }
+  "config_version": 2
 }

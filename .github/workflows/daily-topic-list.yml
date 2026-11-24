@@ -6,7 +6,7 @@ name: Daily topic list (Claude API)
 
 on:
   schedule:
-    - cron: "15 10 * * *"   # engine:topic_list (rewrite with: python3 setup/schedule.py)
+    - cron: "45 3 * * *"   # engine:topic_list (rewrite with: python3 setup/schedule.py)
   workflow_dispatch:
 
 permissions:

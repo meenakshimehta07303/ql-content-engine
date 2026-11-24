@@ -1,109 +1,236 @@
 [
   {
-    "name": "SaaStr",
-    "category": "Sales & GTM",
-    "why": "SaaS go-to-market and scaling advice",
-    "site": "https://www.saastr.com/",
+    "name": "OpenAI News",
+    "category": "Artificial Intelligence",
+    "why": "Model and platform launches (primary source)",
+    "site": "https://openai.com/news/",
     "type": "rss",
-    "url": "https://www.saastr.com/feed/"
+    "url": "https://openai.com/news/rss.xml"
   },
   {
-    "name": "Lenny's Newsletter",
-    "category": "Product-led growth",
-    "why": "Product and growth practice from operators",
-    "site": "https://www.lennysnewsletter.com/",
-    "type": "rss",
-    "url": "https://www.lennysnewsletter.com/feed"
-  },
-  {
-    "name": "Tomasz Tunguz",
-    "category": "Pricing & packaging",
-    "why": "SaaS metrics, pricing and market data",
-    "site": "https://tomtunguz.com/",
-    "type": "rss",
-    "url": "https://tomtunguz.com/index.xml"
-  },
-  {
-    "name": "First Round Review",
-    "category": "Sales & GTM",
-    "why": "Long-form operator playbooks",
-    "site": "https://review.firstround.com/",
-    "type": "rss",
-    "url": "https://review.firstround.com/glossary/rss/"
-  },
-  {
-    "name": "a16z",
-    "category": "Product-led growth",
-    "why": "Software market analysis",
-    "site": "https://a16z.com/",
+    "name": "Anthropic News",
+    "category": "Artificial Intelligence",
+    "why": "Claude, agents and MCP launches (primary source)",
+    "site": "https://www.anthropic.com/news",
     "type": "sitemap",
-    "url": "https://a16z.com/sitemap_index.xml"
+    "url": "https://www.anthropic.com/sitemap.xml",
+    "include": "/news/"
   },
   {
-    "name": "ChartMogul blog",
-    "category": "Retention & expansion",
-    "why": "Subscription metrics and benchmarks",
-    "site": "https://chartmogul.com/blog/",
+    "name": "Google DeepMind Blog",
+    "category": "Artificial Intelligence",
+    "why": "Gemini and research releases (primary source)",
+    "site": "https://deepmind.google/blog/",
     "type": "rss",
-    "url": "https://chartmogul.com/blog/feed"
+    "url": "https://deepmind.google/blog/feed"
   },
   {
-    "name": "Paddle blog",
-    "category": "Pricing & packaging",
-    "why": "SaaS pricing and monetisation",
-    "site": "https://www.paddle.com/blog",
+    "name": "Hugging Face Blog",
+    "category": "Artificial Intelligence",
+    "why": "Open models, fine-tuning and inference",
+    "site": "https://huggingface.co/blog",
+    "type": "rss",
+    "url": "https://huggingface.co/blog/feed.xml"
+  },
+  {
+    "name": "LangChain Blog",
+    "category": "Artificial Intelligence",
+    "why": "Agents, RAG and LLM app engineering",
+    "site": "https://blog.langchain.com/",
+    "type": "auto"
+  },
+  {
+    "name": "Simon Willison",
+    "category": "Artificial Intelligence",
+    "why": "Hands-on LLM engineering and prompt injection",
+    "site": "https://simonwillison.net/",
+    "type": "rss",
+    "url": "https://simonwillison.net/atom/everything/"
+  },
+  {
+    "name": "Latent Space",
+    "category": "Artificial Intelligence",
+    "why": "AI engineering practice and interviews",
+    "site": "https://www.latent.space/",
+    "type": "rss",
+    "url": "https://www.latent.space/feed"
+  },
+  {
+    "name": "The Decoder",
+    "category": "Artificial Intelligence",
+    "why": "Daily AI news with business context",
+    "site": "https://the-decoder.com/",
+    "type": "rss",
+    "url": "https://the-decoder.com/feed/"
+  },
+  {
+    "name": "TechCrunch AI",
+    "category": "Artificial Intelligence",
+    "why": "AI funding, launches and enterprise deals",
+    "site": "https://techcrunch.com/category/artificial-intelligence/",
+    "type": "rss",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  {
+    "name": "InfoQ",
+    "category": "Product Engineering",
+    "why": "Software architecture and engineering practice",
+    "site": "https://www.infoq.com/",
+    "type": "auto"
+  },
+  {
+    "name": "The New Stack",
+    "category": "Product Engineering",
+    "why": "Cloud-native, platform engineering and AI infra",
+    "site": "https://thenewstack.io/",
+    "type": "auto"
+  },
+  {
+    "name": "Martin Fowler",
+    "category": "Product Engineering",
+    "why": "Architecture, modernization and refactoring",
+    "site": "https://martinfowler.com/",
+    "type": "auto"
+  },
+  {
+    "name": "The Pragmatic Engineer",
+    "category": "Product Engineering",
+    "why": "How engineering teams build and ship",
+    "site": "https://blog.pragmaticengineer.com/",
+    "type": "auto"
+  },
+  {
+    "name": "The GitHub Blog",
+    "category": "Product Engineering",
+    "why": "AI-assisted development and DevOps",
+    "site": "https://github.blog/",
+    "type": "auto"
+  },
+  {
+    "name": "AWS News Blog",
+    "category": "Product Engineering",
+    "why": "AWS cloud and AI service launches",
+    "site": "https://aws.amazon.com/blogs/aws/",
+    "type": "auto"
+  },
+  {
+    "name": "Google Cloud Blog",
+    "category": "Product Engineering",
+    "why": "Google Cloud, Vertex AI and data platform news",
+    "site": "https://cloud.google.com/blog",
+    "type": "auto"
+  },
+  {
+    "name": "Microsoft Azure Blog",
+    "category": "Product Engineering",
+    "why": "Azure cloud and Azure AI launches",
+    "site": "https://azure.microsoft.com/en-us/blog/",
+    "type": "auto"
+  },
+  {
+    "name": "OWASP GenAI Security Project",
+    "category": "Security & Governance",
+    "why": "LLM and agent security risks and guidance",
+    "site": "https://genai.owasp.org/",
+    "type": "rss",
+    "url": "https://genai.owasp.org/feed/"
+  },
+  {
+    "name": "NIST News",
+    "category": "Security & Governance",
+    "why": "AI risk management and standards",
+    "site": "https://www.nist.gov/news-events/news",
+    "type": "rss",
+    "url": "https://www.nist.gov/news-events/news/rss.xml",
+    "topic_only": true
+  },
+  {
+    "name": "IAPP",
+    "category": "Security & Governance",
+    "why": "AI governance, privacy and regulation (EU AI Act, DPDP)",
+    "site": "https://iapp.org/news/",
+    "type": "auto",
+    "topic_only": true
+  },
+  {
+    "name": "Lakera Blog",
+    "category": "Security & Governance",
+    "why": "Prompt injection and GenAI security research",
+    "site": "https://www.lakera.ai/blog",
     "type": "sitemap",
-    "url": "https://www.paddle.com/sitemap.xml",
+    "url": "https://www.lakera.ai/sitemap.xml",
     "include": "/blog/"
   },
   {
-    "name": "ProductLed",
-    "category": "Product-led growth",
-    "why": "PLG onboarding and activation",
-    "site": "https://productled.com/blog",
+    "name": "The Hacker News",
+    "category": "Security & Governance",
+    "why": "Security news incl. AI-driven attacks",
+    "site": "https://thehackernews.com/",
     "type": "rss",
-    "url": "https://productled.com/blog/rss.xml"
+    "url": "https://feeds.feedburner.com/TheHackersNews",
+    "topic_only": true
   },
   {
-    "name": "Reforge blog",
-    "category": "Product-led growth",
-    "why": "Growth and retention frameworks",
-    "site": "https://www.reforge.com/blog",
-    "type": "sitemap",
-    "url": "https://www.reforge.com/sitemap.xml",
-    "include": "/blog/"
+    "name": "Dark Reading",
+    "category": "Security & Governance",
+    "why": "Enterprise security and AI risk",
+    "site": "https://www.darkreading.com/",
+    "type": "rss",
+    "url": "https://www.darkreading.com/rss.xml",
+    "topic_only": true
   },
   {
-    "name": "Intercom blog",
-    "category": "Retention & expansion",
-    "why": "Customer service, onboarding, retention",
-    "site": "https://www.intercom.com/blog/",
+    "name": "Hacker News (front page)",
+    "category": "Communities",
+    "why": "What engineers are discussing today",
+    "site": "https://news.ycombinator.com/",
     "type": "rss",
-    "url": "https://www.intercom.com/blog/feed"
+    "url": "https://hnrss.org/frontpage",
+    "topic_only": true
   },
   {
-    "name": "Gong blog",
-    "category": "Sales & GTM",
-    "why": "Sales data and call research",
-    "site": "https://www.gong.io/blog/",
+    "name": "Reddit r/sysadmin",
+    "category": "Communities",
+    "why": "IT and infrastructure pain points from practitioners",
+    "site": "https://www.reddit.com/r/sysadmin/",
     "type": "rss",
-    "url": "https://www.gong.io/blog/rss.xml"
+    "url": "https://www.reddit.com/r/sysadmin/top/.rss?t=day",
+    "topic_only": true
   },
   {
-    "name": "HubSpot Marketing blog",
-    "category": "Marketing & demand",
-    "why": "Inbound and demand gen",
-    "site": "https://blog.hubspot.com/marketing",
+    "name": "Reddit r/startups",
+    "category": "Communities",
+    "why": "Founder problems and build decisions",
+    "site": "https://www.reddit.com/r/startups/",
     "type": "rss",
-    "url": "https://blog.hubspot.com/marketing/rss.xml"
+    "url": "https://www.reddit.com/r/startups/top/.rss?t=day",
+    "topic_only": true
   },
   {
-    "name": "TechCrunch",
-    "category": "Sales & GTM",
-    "why": "Funding and launches (SaaS stories only)",
-    "site": "https://techcrunch.com/",
+    "name": "Reddit r/SaaS",
+    "category": "Communities",
+    "why": "SaaS founders discussing building with AI",
+    "site": "https://www.reddit.com/r/SaaS/",
     "type": "rss",
-    "url": "https://techcrunch.com/feed/",
+    "url": "https://www.reddit.com/r/SaaS/top/.rss?t=day",
+    "topic_only": true
+  },
+  {
+    "name": "Reddit r/entrepreneur",
+    "category": "Communities",
+    "why": "Business owner problems worth solving",
+    "site": "https://www.reddit.com/r/entrepreneur/",
+    "type": "rss",
+    "url": "https://www.reddit.com/r/entrepreneur/top/.rss?t=day",
+    "topic_only": true
+  },
+  {
+    "name": "Reddit r/indiehackers",
+    "category": "Communities",
+    "why": "Builders discussing products, stacks and AI tools",
+    "site": "https://www.reddit.com/r/indiehackers/",
+    "type": "rss",
+    "url": "https://www.reddit.com/r/indiehackers/top/.rss?t=day",
     "topic_only": true
   }
 ]
