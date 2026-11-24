@@ -4,104 +4,106 @@
     "category": "Sales & GTM",
     "why": "SaaS go-to-market and scaling advice",
     "site": "https://www.saastr.com/",
-    "type": "auto",
-    "url": "https://www.saastr.com/"
+    "type": "rss",
+    "url": "https://www.saastr.com/feed/"
   },
   {
     "name": "Lenny's Newsletter",
     "category": "Product-led growth",
     "why": "Product and growth practice from operators",
     "site": "https://www.lennysnewsletter.com/",
-    "type": "auto",
-    "url": "https://www.lennysnewsletter.com/"
+    "type": "rss",
+    "url": "https://www.lennysnewsletter.com/feed"
   },
   {
     "name": "Tomasz Tunguz",
     "category": "Pricing & packaging",
     "why": "SaaS metrics, pricing and market data",
     "site": "https://tomtunguz.com/",
-    "type": "auto",
-    "url": "https://tomtunguz.com/"
+    "type": "rss",
+    "url": "https://tomtunguz.com/index.xml"
   },
   {
     "name": "First Round Review",
     "category": "Sales & GTM",
     "why": "Long-form operator playbooks",
     "site": "https://review.firstround.com/",
-    "type": "auto",
-    "url": "https://review.firstround.com/"
+    "type": "rss",
+    "url": "https://review.firstround.com/glossary/rss/"
   },
   {
     "name": "a16z",
     "category": "Product-led growth",
     "why": "Software market analysis",
     "site": "https://a16z.com/",
-    "type": "auto",
-    "url": "https://a16z.com/"
+    "type": "sitemap",
+    "url": "https://a16z.com/sitemap_index.xml"
   },
   {
     "name": "ChartMogul blog",
     "category": "Retention & expansion",
     "why": "Subscription metrics and benchmarks",
     "site": "https://chartmogul.com/blog/",
-    "type": "auto",
-    "url": "https://chartmogul.com/blog/"
+    "type": "rss",
+    "url": "https://chartmogul.com/blog/feed"
   },
   {
     "name": "Paddle blog",
     "category": "Pricing & packaging",
     "why": "SaaS pricing and monetisation",
     "site": "https://www.paddle.com/blog",
-    "type": "auto",
-    "url": "https://www.paddle.com/blog"
+    "type": "sitemap",
+    "url": "https://www.paddle.com/sitemap.xml",
+    "include": "/blog/"
   },
   {
     "name": "ProductLed",
     "category": "Product-led growth",
     "why": "PLG onboarding and activation",
     "site": "https://productled.com/blog",
-    "type": "auto",
-    "url": "https://productled.com/blog"
+    "type": "rss",
+    "url": "https://productled.com/blog/rss.xml"
   },
   {
     "name": "Reforge blog",
     "category": "Product-led growth",
     "why": "Growth and retention frameworks",
     "site": "https://www.reforge.com/blog",
-    "type": "auto",
-    "url": "https://www.reforge.com/blog"
+    "type": "sitemap",
+    "url": "https://www.reforge.com/sitemap.xml",
+    "include": "/blog/"
   },
   {
     "name": "Intercom blog",
     "category": "Retention & expansion",
     "why": "Customer service, onboarding, retention",
     "site": "https://www.intercom.com/blog/",
-    "type": "auto",
-    "url": "https://www.intercom.com/blog/"
+    "type": "rss",
+    "url": "https://www.intercom.com/blog/feed"
   },
   {
     "name": "Gong blog",
     "category": "Sales & GTM",
     "why": "Sales data and call research",
     "site": "https://www.gong.io/blog/",
-    "type": "auto",
-    "url": "https://www.gong.io/blog/"
+    "type": "rss",
+    "url": "https://www.gong.io/blog/rss.xml"
   },
   {
     "name": "HubSpot Marketing blog",
     "category": "Marketing & demand",
     "why": "Inbound and demand gen",
     "site": "https://blog.hubspot.com/marketing",
-    "type": "auto",
-    "url": "https://blog.hubspot.com/marketing"
+    "type": "rss",
+    "url": "https://blog.hubspot.com/marketing/rss.xml"
   },
   {
     "name": "TechCrunch",
     "category": "Sales & GTM",
     "why": "Funding and launches (SaaS stories only)",
     "site": "https://techcrunch.com/",
-    "type": "auto",
-    "url": "https://techcrunch.com/",
+    "type": "rss",
+    "url": "https://techcrunch.com/feed/",
     "topic_only": true
   }
 ]
