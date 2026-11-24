@@ -3,7 +3,7 @@
 Every source, grouped by category: what it's for and how it did on the last run.
 This file is rewritten automatically after each run. To add or remove a source, edit `sources.json` in this folder.
 
-**Last run:** 2026-11-24 10:20 UTC · **Scanned automatically:** 24 of 24 working · **Check manually:** 6
+**Last run:** 2026-11-24 10:38 UTC · **Scanned automatically:** 24 of 24 working · **Check manually:** 6
 
 ## Artificial Intelligence
 
@@ -25,11 +25,11 @@ This file is rewritten automatically after each run. To add or remove a source, 
 |---|---|---|---|---|---|---|
 | 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-11-24 | 0 |
 | 11 | [The New Stack](https://thenewstack.io/) | Cloud-native, platform engineering and AI infra | 🟢 working | 26 | 2026-11-23 | 0 |
-| 12 | [Martin Fowler](https://martinfowler.com/) | Architecture, modernization and refactoring | 🟢 working | 30 | 2026-11-20 | 3 |
+| 12 | [Martin Fowler](https://martinfowler.com/) | Architecture, modernization and refactoring | 🟢 working | 30 | 2026-11-20 | 0 |
 | 13 | [The Pragmatic Engineer](https://blog.pragmaticengineer.com/) | How engineering teams build and ship | 🟢 working | 15 | 2026-11-19 | 0 |
 | 14 | [The GitHub Blog](https://github.blog/) | AI-assisted development and DevOps | 🟢 working | 10 | 2026-11-19 | 0 |
 | 15 | [AWS News Blog](https://aws.amazon.com/blogs/aws/) | AWS cloud and AI service launches | 🟢 working | 20 | 2026-11-18 | 0 |
-| 16 | [Google Cloud Blog](https://cloud.google.com/blog) | Google Cloud, Vertex AI and data platform news | 🟢 working | 20 | 2026-11-23 | 12 |
+| 16 | [Google Cloud Blog](https://cloud.google.com/blog) | Google Cloud, Vertex AI and data platform news | 🟢 working | 20 | 2026-11-23 | 0 |
 | 17 | [Microsoft Azure Blog](https://azure.microsoft.com/en-us/blog/) | Azure cloud and Azure AI launches | 🟢 working | 10 | 2026-11-17 | 0 |
 
 ## Security & Governance
@@ -41,14 +41,14 @@ This file is rewritten automatically after each run. To add or remove a source, 
 | 20 | [IAPP](https://iapp.org/news/) | AI governance, privacy and regulation (EU AI Act, DPDP) (no public feed: open it yourself) | 📌 check manually (no feed) |  |  |  |
 | 21 | [Future of Privacy Forum](https://fpf.org/) | AI governance, privacy law and policy analysis | 🟢 working · on-topic stories only | 4 | 2026-11-12 | 0 |
 | 22 | [Lakera Blog](https://www.lakera.ai/blog) | Prompt injection and GenAI security research | 🟢 working | 91 | 2026-11-16 | 0 |
-| 23 | [The Hacker News](https://thehackernews.com/) | Security news incl. AI-driven attacks | 🟢 working · on-topic stories only | 24 | 2026-11-24 | 5 |
-| 24 | [Dark Reading](https://www.darkreading.com/) | Enterprise security and AI risk | 🟢 working · on-topic stories only | 27 | 2026-11-23 | 0 |
+| 23 | [The Hacker News](https://thehackernews.com/) | Security news incl. AI-driven attacks | 🟢 working · on-topic stories only | 16 | 2026-11-24 | 0 |
+| 24 | [Dark Reading](https://www.darkreading.com/) | Enterprise security and AI risk | 🟢 working · on-topic stories only | 26 | 2026-11-23 | 0 |
 
 ## Communities
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 25 | [Hacker News (front page)](https://news.ycombinator.com/) | What engineers are discussing today | 🟢 working · on-topic stories only | 3 | 2026-11-24 | 1 |
+| 25 | [Hacker News (front page)](https://news.ycombinator.com/) | What engineers are discussing today | 🟢 working · on-topic stories only | 2 | 2026-11-24 | 0 |
 | 26 | [Reddit r/sysadmin](https://www.reddit.com/r/sysadmin/) | IT and infrastructure pain points from practitioners (Reddit blocks automated scans: browse it yourself) | 📌 check manually (no feed) |  |  |  |
 | 27 | [Reddit r/startups](https://www.reddit.com/r/startups/) | Founder problems and build decisions (Reddit blocks automated scans: browse it yourself) | 📌 check manually (no feed) |  |  |  |
 | 28 | [Reddit r/SaaS](https://www.reddit.com/r/SaaS/) | SaaS founders discussing building with AI (Reddit blocks automated scans: browse it yourself) | 📌 check manually (no feed) |  |  |  |
