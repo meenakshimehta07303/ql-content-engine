@@ -262,10 +262,10 @@
   {
     "name": "Harvard Business Review",
     "category": "Buyer research & data",
-    "why": "Executive view on AI, technology and transformation",
+    "why": "Executive view on AI, technology and transformation (blocks automated scans: open it yourself)",
     "site": "https://hbr.org/",
-    "type": "rss",
-    "url": "https://feeds.hbr.org/harvardbusiness",
+    "type": "manual",
+    "url": "https://hbr.org/",
     "topic_only": true
   },
   {
