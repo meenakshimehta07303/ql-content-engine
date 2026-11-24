@@ -282,13 +282,14 @@ BOOST_TERMS = AI_TERMS    # a story mentioning one of these gets +1 (set "boost_
 MIN_SCORE_FOR_NOTION = 2
 
 def load_territories(base):
-    global TERRITORY_KEYWORDS, TERRITORY_ORDER, TOPIC_TERMS, TOP_LABEL, BOOST_TERMS
+    global TERRITORY_KEYWORDS, TERRITORY_ORDER, TOPIC_TERMS, TOP_LABEL, BOOST_TERMS, MIN_SCORE_FOR_NOTION
     cfg = load_json(os.path.join(base, "territories.json"), {})
     TERRITORY_KEYWORDS = cfg.get("keywords", {})
     TERRITORY_ORDER = cfg.get("order") or list(TERRITORY_KEYWORDS)
     TOPIC_TERMS = cfg.get("topic_terms", [])
     TOP_LABEL = cfg.get("top_label", TOP_LABEL)
     BOOST_TERMS = [k.lower() for k in cfg.get("boost_terms", AI_TERMS)]
+    MIN_SCORE_FOR_NOTION = int(cfg.get("min_top_score", MIN_SCORE_FOR_NOTION))
 
 def _has(text, kws):
     return any(re.search(r"(?<![a-z0-9])" + re.escape(k), text) for k in kws)
@@ -461,6 +462,11 @@ def main():
         if inc:
             pats = inc if isinstance(inc, list) else [inc]
             items = [it for it in items if any(pt in it[1] for pt in pats)]
+        # Optional: drop links containing any of these (index or category pages).
+        exc = s.get("exclude")
+        if exc:
+            pats = exc if isinstance(exc, list) else [exc]
+            items = [it for it in items if not any(pt in it[1] for pt in pats)]
         # General news sites: keep only AI-related stories (judged from the title or link slug).
         before_ai = len(items)
         if s.get("ai_only"):
