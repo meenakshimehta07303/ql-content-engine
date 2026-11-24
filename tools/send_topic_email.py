@@ -19,18 +19,18 @@ page_url = os.environ.get("TOPIC_PAGE_URL") or ""
 full = os.path.join(root, "content", "topic-lists", f"{today}.email.html")
 if os.path.exists(full):
     body = open(full).read()
-    subject = f"{site} topics — {today}"
+    subject = f"{site} topics: {today}"
 else:
     digests = sorted(glob.glob(os.path.join(root, "scanner", "sources", "digests", "digest-*.md")))
     if not digests:
         sys.exit("No topic list and no digest found; nothing to send.")
     md = open(digests[-1]).read()
     picks = re.findall(r"^- \[(.+?)\]\((\S+?)\) — (.+?)(?:  ·|  `|$)", md.split("## Other")[0], re.M)[:25]
-    rows = "".join(f'<li><a href="{html.escape(u)}">{html.escape(t)}</a> — {html.escape(s)}</li>' for t, u, s in picks)
-    body = (f'<div style="font-family:Arial,sans-serif;max-width:680px"><h2>{html.escape(site)} — scanner top picks</h2>'
+    rows = "".join(f'<li><a href="{html.escape(u)}">{html.escape(t)}</a> · {html.escape(s)}</li>' for t, u, s in picks)
+    body = (f'<div style="font-family:Arial,sans-serif;max-width:680px"><h2>{html.escape(site)}: scanner top picks</h2>'
             f'<p>The full topic list wasn\'t built today, so here are the scanner\'s top picks from {os.path.basename(digests[-1])[7:17]}.</p>'
             f'<ol>{rows}</ol>' + (f'<p><a href="{page_url}">Last full topic list</a></p>' if page_url else '') + '</div>')
-    subject = f"{site} top picks — {today} (topic list not built)"
+    subject = f"{site} top picks: {today} (topic list not built)"
 
 to = os.environ.get("MAIL_TO")
 if not to:
