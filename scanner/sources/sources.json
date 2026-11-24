@@ -14,7 +14,14 @@
     "site": "https://www.anthropic.com/news",
     "type": "sitemap",
     "url": "https://www.anthropic.com/sitemap.xml",
-    "include": "/news/"
+    "include": "/news/",
+    "exclude": [
+      "/news/announcements",
+      "/news/models",
+      "/news/partnerships",
+      "/news/page",
+      "/news/category"
+    ]
   },
   {
     "name": "Google DeepMind Blog",
@@ -93,8 +100,8 @@
     "category": "Product Engineering",
     "why": "Architecture, modernization and refactoring",
     "site": "https://martinfowler.com/",
-    "type": "manual",
-    "url": "https://martinfowler.com/"
+    "type": "rss",
+    "url": "https://martinfowler.com/feed.atom"
   },
   {
     "name": "The Pragmatic Engineer",
@@ -125,9 +132,8 @@
     "category": "Product Engineering",
     "why": "Google Cloud, Vertex AI and data platform news",
     "site": "https://cloud.google.com/blog",
-    "type": "sitemap",
-    "url": "https://cloud.google.com/sitemap.xml",
-    "include": "/blog/"
+    "type": "rss",
+    "url": "https://cloudblog.withgoogle.com/rss/"
   },
   {
     "name": "Microsoft Azure Blog",
@@ -157,11 +163,20 @@
   {
     "name": "IAPP",
     "category": "Security & Governance",
-    "why": "AI governance, privacy and regulation (EU AI Act, DPDP)",
+    "why": "AI governance, privacy and regulation (EU AI Act, DPDP) (no public feed: open it yourself)",
     "site": "https://iapp.org/news/",
     "type": "manual",
     "topic_only": true,
     "url": "https://iapp.org/news/"
+  },
+  {
+    "name": "Future of Privacy Forum",
+    "category": "Security & Governance",
+    "why": "AI governance, privacy law and policy analysis",
+    "site": "https://fpf.org/",
+    "type": "rss",
+    "url": "https://fpf.org/feed/",
+    "topic_only": true
   },
   {
     "name": "Lakera Blog",
@@ -202,46 +217,46 @@
   {
     "name": "Reddit r/sysadmin",
     "category": "Communities",
-    "why": "IT and infrastructure pain points from practitioners",
+    "why": "IT and infrastructure pain points from practitioners (Reddit blocks automated scans: browse it yourself)",
     "site": "https://www.reddit.com/r/sysadmin/",
-    "type": "rss",
-    "url": "https://www.reddit.com/r/sysadmin/top/.rss?t=day",
+    "type": "manual",
+    "url": "https://www.reddit.com/r/sysadmin/",
     "topic_only": true
   },
   {
     "name": "Reddit r/startups",
     "category": "Communities",
-    "why": "Founder problems and build decisions",
+    "why": "Founder problems and build decisions (Reddit blocks automated scans: browse it yourself)",
     "site": "https://www.reddit.com/r/startups/",
-    "type": "rss",
-    "url": "https://www.reddit.com/r/startups/top/.rss?t=day",
+    "type": "manual",
+    "url": "https://www.reddit.com/r/startups/",
     "topic_only": true
   },
   {
     "name": "Reddit r/SaaS",
     "category": "Communities",
-    "why": "SaaS founders discussing building with AI",
+    "why": "SaaS founders discussing building with AI (Reddit blocks automated scans: browse it yourself)",
     "site": "https://www.reddit.com/r/SaaS/",
-    "type": "rss",
-    "url": "https://www.reddit.com/r/SaaS/top/.rss?t=day",
+    "type": "manual",
+    "url": "https://www.reddit.com/r/SaaS/",
     "topic_only": true
   },
   {
     "name": "Reddit r/entrepreneur",
     "category": "Communities",
-    "why": "Business owner problems worth solving",
+    "why": "Business owner problems worth solving (Reddit blocks automated scans: browse it yourself)",
     "site": "https://www.reddit.com/r/entrepreneur/",
-    "type": "rss",
-    "url": "https://www.reddit.com/r/entrepreneur/top/.rss?t=day",
+    "type": "manual",
+    "url": "https://www.reddit.com/r/entrepreneur/",
     "topic_only": true
   },
   {
     "name": "Reddit r/indiehackers",
     "category": "Communities",
-    "why": "Builders discussing products, stacks and AI tools",
+    "why": "Builders discussing products, stacks and AI tools (Reddit blocks automated scans: browse it yourself)",
     "site": "https://www.reddit.com/r/indiehackers/",
-    "type": "rss",
-    "url": "https://www.reddit.com/r/indiehackers/top/.rss?t=day",
+    "type": "manual",
+    "url": "https://www.reddit.com/r/indiehackers/",
     "topic_only": true
   }
 ]

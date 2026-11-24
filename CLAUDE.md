@@ -12,7 +12,7 @@ Read `engine.config.json` at the start of any content task: it holds the brand, 
 - Rule: Never name competitor companies in any content
 - Rule: Never use price or cost language (cheaper, cost-effective, affordable, value for money)
 - Brand tone: follow `brand/tone-guide.md` for every piece. Where it conflicts with this file, this file wins: say "AI-native engineering and solutions company" (no "end-to-end"); CTA is "Book an AI-Native Assessment" (not "Book a Free Architecture Review"); never use em dashes; the guide's competitor research (Part 2) is internal reference only and competitor names never appear in content; don't use "From problem statement to scale" as a tagline until it is confirmed.
-- Cadence: 1 deep post, 3 decode posts and 5 LinkedIn posts a week; 1 Instagram post a day; 1 Reddit thread and 1 LinkedIn newsletter a week.
+- Cadence: 1 deep post, 3 decode posts and 5 LinkedIn posts a week; 1 Instagram post a day; 1 LinkedIn newsletter a week.
 - Industries to focus examples and topics on: Healthtech, Fintech, Edtech, Event management, SaaS, Lifestyle, Real estate.
 - CTA: end of blog, decode, newsletter and QL posts = "Book an AI-Native Assessment"; mid-post = a related Quokka Labs service page or case study; Meenakshi's personal LinkedIn posts = "Subscribe to the AI-native engineering newsletter".
 - Skills live in `.claude/skills/`; docs in `docs/`. Don't publish, schedule or send anything without an explicit go-ahead.
