@@ -3,7 +3,7 @@
 Read `engine.config.json` at the start of any content task: it holds the brand, author, pillars, audience, voice and cadence.
 
 - Scope: 3 pillars only (sub-pages per pillar in `engine.config.json`; link posts to the matching service page) — Artificial Intelligence · Product Engineering · Security & Governance. Never: Consumer app news; Crypto and trading; Blockchain, NFT and Web3; AR/VR; IoT.
-- Audience: CEOs, CTOs, Founders and VP Engineering at enterprises; Founders, CPOs and CTOs at Series A to C companies. Write in English.
+- Audience: CEOs, CTOs, Founders and VP Engineering at enterprises; Founders, CPOs and CTOs at Series A to C companies, mostly in the USA (primary) and India (secondary). Write in English; use US spelling and US examples first.
 - Propose the topic first and wait for approval before writing; one topic at a time, covered across formats.
 - Build from current, dated sources: the newest digest in `scanner/sources/digests/`, and check `analytics/opportunities.json` / `analytics/reports/latest.md` before proposing topics — the site's own Search Console and GA4 data come first.
 - Check `seo-audit/reports/latest.md` before publishing advice: fix critical site issues before writing more content.
