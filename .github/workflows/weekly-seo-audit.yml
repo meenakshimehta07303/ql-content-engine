@@ -5,7 +5,7 @@ name: Weekly SEO audit
 
 on:
   schedule:
-    - cron: "0 7 * * 1"   # engine:seo_audit (rewrite with: python3 setup/schedule.py)
+    - cron: "30 1 * * 1"   # engine:seo_audit (rewrite with: python3 setup/schedule.py)
   workflow_dispatch:
     inputs:
       max_pages:
