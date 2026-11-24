@@ -8,3 +8,157 @@ date,source,title,url,territory,angle,score,status
 2026-11-24,Lenny's Newsletter,OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer),https://www.lennysnewsletter.com/p/openclaw-for-executives-automate,,,0,raw
 2026-11-24,Lenny's Newsletter,First principles: What it takes to be a great product manager in the AI era | Sherif Mansour,https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to,,,1,raw
 2026-11-24,Tomasz Tunguz,What Kind of Factory Will You Build?,https://tomtunguz.com/what-kind-of-factory-will-you-build/,Sales & GTM · Marketing & demand,,4,raw
+2026-11-24,OpenAI News,OpenAI and Cisco introduce Shirudo,https://openai.com/index/introducing-shirudo,,,0,raw
+2026-11-24,OpenAI News,Connected intelligence for in-house legal,https://openai.com/business/learn/connected-intelligence-for-in-house-legal,,,1,raw
+2026-11-24,OpenAI News,Richpanel helps companies automate 50% of support in 30 days,https://openai.com/business/customer-stories/richpanel-ai-customer-support,,,1,raw
+2026-11-24,OpenAI News,Perplexity and Intelligence,https://openai.com/index/perplexity-and-intelligence,Product Engineering,,3,raw
+2026-11-24,OpenAI News,Combatting adversarial distillation,https://openai.com/index/combatting-adversarial-distillation,,,0,raw
+2026-11-24,OpenAI News,Hebbia sees improvements in financial research with GPT-6 Astra,https://openai.com/business/customer-stories/hebbia,,,0,raw
+2026-11-24,OpenAI News,Can AI help scientists identify promising drug candidates?,https://openai.com/index/introducing-medchembench,,,1,raw
+2026-11-24,OpenAI News,How OpenAI’s Performance Factory keeps ChatGPT fast,https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast,,,0,raw
+2026-11-24,OpenAI News,See PR scans in action,https://openai.com/business/learn/pr-scans-demo,,,0,raw
+2026-11-24,OpenAI News,Get started with Daybreak Blue,https://openai.com/business/learn/daybreak-blue-onboarding-demo,,,0,raw
+2026-11-24,OpenAI News,Explore the Codex Security Plugin,https://openai.com/business/learn/codex-security-plugin-demo,,,0,raw
+2026-11-24,OpenAI News,Deploying Daybreak Red,https://openai.com/business/learn/deploying-daybreak-red,Product Engineering,,2,raw
+2026-11-24,Anthropic News,Advancing Claude for Financial Services,https://www.anthropic.com/news/advancing-claude-for-financial-services,,,1,raw
+2026-11-24,Anthropic News,Announcements,https://www.anthropic.com/news/announcements,Artificial Intelligence,,3,raw
+2026-11-24,Anthropic News,Focus areas for The Anthropic Institute,https://www.anthropic.com/news/anthropic-institute-agenda,,,1,raw
+2026-11-24,Anthropic News,Anthropic prices initial public offering,https://www.anthropic.com/news/anthropic-prices-initial-public-offering,,,0,raw
+2026-11-24,Anthropic News,Expanding the Cyber Verification Program,https://www.anthropic.com/news/cyber-verification-program,Security & Governance,,2,raw
+2026-11-24,Anthropic News,Features,https://www.anthropic.com/news/features,,,1,raw
+2026-11-24,Anthropic News,"Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",https://www.anthropic.com/news/ipo-close,,,0,raw
+2026-11-24,Anthropic News,Models,https://www.anthropic.com/news/models,Artificial Intelligence,,3,raw
+2026-11-24,Anthropic News,Partnerships,https://www.anthropic.com/news/partnerships,Product Engineering,,3,raw
+2026-11-24,Anthropic News,Policy,https://www.anthropic.com/news/policy,,,1,raw
+2026-11-24,Anthropic News,Product,https://www.anthropic.com/news/product,,,1,raw
+2026-11-24,Anthropic News,Safeguards,https://www.anthropic.com/news/safeguards,,,1,raw
+2026-11-24,Google DeepMind Blog,Finding faster quantum algorithms with agents and formal verification,https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/,,,1,raw
+2026-11-24,Google DeepMind Blog,Introducing Gemini 4 Neon,https://deepmind.google/blog/introducing-gemini-4-neon/,,,1,raw
+2026-11-24,Google DeepMind Blog,Genie 4 is now available,https://deepmind.google/blog/genie-4-is-now-available/,,,1,raw
+2026-11-24,Hugging Face Blog,RoboTrack: Point tracking for real-world robotic manipulation,https://huggingface.co/blog/allenai/robotrack,,,1,raw
+2026-11-24,Hugging Face Blog,How to build and maintain an agentic evaluation,https://huggingface.co/blog/agentic-evals,Artificial Intelligence,,3,raw
+2026-11-24,Hugging Face Blog,"Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",https://huggingface.co/blog/inkling2mini,Artificial Intelligence,,2,raw
+2026-11-24,Hugging Face Blog,Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost,https://huggingface.co/blog/harness-adapters-at-scale,Artificial Intelligence,,2,raw
+2026-11-24,Hugging Face Blog,DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency,https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin,,,1,raw
+2026-11-24,Hugging Face Blog,Why your fine-tuning job takes longer than the FLOPs say,https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time,Artificial Intelligence,,3,raw
+2026-11-24,Hugging Face Blog,Time-Series Models in the Streamhouse: A New Frontier and Use Cases,https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse,Product Engineering,,2,raw
+2026-11-24,Hugging Face Blog,"180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",https://huggingface.co/blog/moe-expert-streaming,Artificial Intelligence,,2,raw
+2026-11-24,Hugging Face Blog,Rumble-2-Flash: an open 0.5B speech model for 40+ languages,https://huggingface.co/blog/rumble-2-flash,Artificial Intelligence,,3,raw
+2026-11-24,LangChain Blog,How to build a knowledge factory for AI agents,https://www.langchain.com/blog/knowledge-factory,Artificial Intelligence,,3,raw
+2026-11-24,LangChain Blog,LangChain Raises $300M Series C at $3B Valuation,https://www.langchain.com/blog/series-c,,,1,raw
+2026-11-24,LangChain Blog,"LangSmith Tool Gateway: Secure, governed tool use for agents",https://www.langchain.com/blog/langsmith-tool-gateway,,,1,raw
+2026-11-24,LangChain Blog,Why agent governance starts with observability,https://www.langchain.com/blog/agent-governance-observability,Artificial Intelligence · Security & Governance,,4,raw
+2026-11-24,LangChain Blog,Your coding agent bill doubled. Here’s how to fix it.,https://www.langchain.com/blog/fix-your-coding-agent-bill,,,1,raw
+2026-11-24,LangChain Blog,Announcing Data Annotation Queues,https://www.langchain.com/blog/announcing-data-annotation-queue,Artificial Intelligence,,3,raw
+2026-11-24,LangChain Blog,Catch production failures early with LangSmith Alerts,https://www.langchain.com/blog/langsmith-alerts,,,0,raw
+2026-11-24,LangChain Blog,LangSmith for Coding Agents: Now track spend by outcome,https://www.langchain.com/blog/langsmith-coding-agents-roi,,,1,raw
+2026-11-24,LangChain Blog,How to Choose the Right Sandbox for AI Agents,https://www.langchain.com/blog/how-to-choose-the-right-sandbox-for-your-agent,Artificial Intelligence,,3,raw
+2026-11-24,LangChain Blog,Protect sensitive data in your traces: new controls in LangSmith,https://www.langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith,,,0,raw
+2026-11-24,LangChain Blog,New context engineering challenges in late 2026,https://www.langchain.com/blog/context-engineering-challenges-late-2026,,,0,raw
+2026-11-24,LangChain Blog,"How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Deep Agents",https://www.langchain.com/blog/proactive-agents,,,0,raw
+2026-11-24,Simon Willison,datasette-charts 0.2a0,https://simonwillison.net/2026/Nov/24/datasette-charts/,Artificial Intelligence,,3,raw
+2026-11-24,Simon Willison,datasette-agent 0.7a1,https://simonwillison.net/2026/Nov/24/datasette-agent/,Artificial Intelligence,,3,raw
+2026-11-24,Simon Willison,GLM-5.4: Toward Generalized Coding with Our First Loop Transformer,https://simonwillison.net/2026/Nov/23/glm-54/,Artificial Intelligence · Product Engineering,,4,raw
+2026-11-24,Simon Willison,Ladybird's first alpha release,https://simonwillison.net/2026/Nov/23/ladybird/,,,1,raw
+2026-11-24,Simon Willison,datasette-charts 0.1a0,https://simonwillison.net/2026/Nov/23/datasette-charts/,Artificial Intelligence,,3,raw
+2026-11-24,Simon Willison,Select Styling Specimens,https://simonwillison.net/2026/Nov/22/select-styling/,Artificial Intelligence,,3,raw
+2026-11-24,Simon Willison,Muru,https://simonwillison.net/2026/Nov/21/muru/,Artificial Intelligence · Product Engineering,,4,raw
+2026-11-24,Simon Willison,Quoting Ravi Vakil,https://simonwillison.net/2026/Nov/20/ravi-vakil/,,,0,raw
+2026-11-24,Simon Willison,Quoting Levent Alpöge,https://simonwillison.net/2026/Nov/20/levent-alpoge/,,,0,raw
+2026-11-24,Simon Willison,llm-gemini 0.38.1,https://simonwillison.net/2026/Nov/20/llm-gemini/,Artificial Intelligence,,3,raw
+2026-11-24,Simon Willison,Token fraud is here and it’s BAD (YouTube),https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/,Artificial Intelligence,,3,raw
+2026-11-24,Simon Willison,PostgreSQL 19 Released,https://simonwillison.net/2026/Nov/19/postgresql-19/,Artificial Intelligence,,3,raw
+2026-11-24,Latent Space,"[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/,,,1,raw
+2026-11-24,Latent Space,[AINews] Riemann Hypothesis proved...twice independently,https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/,,,0,raw
+2026-11-24,Latent Space,The War Against Slop and an Emerging Weapon to Fight it: Formal Verification,https://latent.space/p/formal-verification/,,,1,raw
+2026-11-24,Latent Space,"[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/,Product Engineering,,2,raw
+2026-11-24,Latent Space,"Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",https://latent.space/p/linear-scaling/,,,1,raw
+2026-11-24,Latent Space,[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender,https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/,,,0,raw
+2026-11-24,Latent Space,"[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/,,,0,raw
+2026-11-24,Latent Space,Cloudflare Joins the Jevolution and Labels Itself a Neolab,https://latent.space/p/cloudflare/,Product Engineering,,2,raw
+2026-11-24,Latent Space,"[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/,Product Engineering,,3,raw
+2026-11-24,The Decoder,"OpenAI updates ChatGPT to handle complex everyday questions, web searches, and images more reliably",https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/,,,0,raw
+2026-11-24,The Decoder,Anthropic's appetite for compute is pushing xAI toward a rent-over-build strategy,https://the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy/,,,1,raw
+2026-11-24,The Decoder,OpenAI warns that upcoming AI systems could outpace safety checks and urges rivals to agree on shared limits,https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/,,,1,raw
+2026-11-24,The Decoder,Z.ai follows OpenAI into loop transformer territory with its new 750B flagship model,https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/,Product Engineering,,3,raw
+2026-11-24,The Decoder,Chinese military fears AI could let the US find and destroy its nuclear missiles,https://the-decoder.com/chinese-military-fears-ai-could-let-the-us-find-and-destroy-its-nuclear-missiles/,,,1,raw
+2026-11-24,The Decoder,Nvidia tried life without Jensen Huang and it lasted about two weeks,https://the-decoder.com/nvidia-tried-life-without-jensen-huang-and-it-lasted-about-two-weeks/,,,1,raw
+2026-11-24,The Decoder,Meta's Alexandr Wang warns the AI industry isn't ready for what's coming after Riemann breakthrough,https://the-decoder.com/metas-alexandr-wang-warns-the-ai-industry-isnt-ready-for-whats-coming-after-riemann-breakthrough/,,,1,raw
+2026-11-24,The Decoder,US spies tracked Nvidia scandal figure's ties to Chinese intelligence for over a year,https://the-decoder.com/us-spies-tracked-nvidia-scandal-figures-ties-to-chinese-intelligence-for-over-a-year/,,,1,raw
+2026-11-24,The Decoder,"GPT-6.2 Astra solved a math theorem no other AI could crack, then invented its own proof strategy",https://the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy/,,,1,raw
+2026-11-24,The Decoder,AI coding agents ace isolated tests but complete fewer than one in ten tasks in a simulated workplace,https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/,Product Engineering,,3,raw
+2026-11-24,TechCrunch AI,"Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/,Artificial Intelligence · Product Engineering,,4,raw
+2026-11-24,TechCrunch AI,Supertake raises $20M to let AI agents turn your market predictions into stock portfolios,https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/,Artificial Intelligence,,3,raw
+2026-11-24,TechCrunch AI,Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal,https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/,,,0,raw
+2026-11-24,TechCrunch AI,"Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/,,,0,raw
+2026-11-24,TechCrunch AI,Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ,https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/,,,0,raw
+2026-11-24,TechCrunch AI,Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses,https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/,,,1,raw
+2026-11-24,TechCrunch AI,Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO,https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/,,,0,raw
+2026-11-24,TechCrunch AI,Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips,https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/,Product Engineering,,3,raw
+2026-11-24,TechCrunch AI,Jensen Huang isn’t out of the woods yet,https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/,,,0,raw
+2026-11-24,TechCrunch AI,Trump reportedly called into Nvidia board meeting to advocate for Huang’s return,https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/,,,0,raw
+2026-11-24,TechCrunch AI,"Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/,,,0,raw
+2026-11-24,TechCrunch AI,Sierra doubles valuation to $30B within six months as demand for AI in CX takes off,https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/,,,1,raw
+2026-11-24,InfoQ,"Article: Engineering Around Non-Determinism: Evals, Grounding, and Release Gates for AI-Drafted Suspicious Reports",https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,1,raw
+2026-11-24,InfoQ,QCon San Francisco 2026: Lessons from Building a $100M Product in Six Weeks at OpenAI,https://www.infoq.com/news/2026/11/qcon-sf-openai-lessons/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,0,raw
+2026-11-24,InfoQ,QCon San Francisco 2026: Securing AI Agents in Production,https://www.infoq.com/news/2026/11/qcon-ai-agent-security/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,Artificial Intelligence,,3,raw
+2026-11-24,InfoQ,How LinkedIn Built a View-Agnostic Analytics System for Modern iOS UI Architectures,https://www.infoq.com/news/2026/11/linkedin-view-agnostic-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,Product Engineering,,2,raw
+2026-11-24,InfoQ,JEP 545 Moves ZGC Memory Preparation off the Startup Path in JDK 28,https://www.infoq.com/news/2026/11/jep-545-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,0,raw
+2026-11-24,InfoQ,"Java News Roundup: Java4Shell, Oracle CSPUs, OpenJDK, Azul Payara, BellSoft, Helidon, LangChain4j",https://www.infoq.com/news/2026/11/java-news-roundup-nov16-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,0,raw
+2026-11-24,InfoQ,Netflix at QConSF 2026: Retrofitting the SDLC for AI Coding Agents,https://www.infoq.com/news/2026/11/netflix-sdlc-ai-coding-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,1,raw
+2026-11-24,InfoQ,Agoda Reduces API Code Review Time by 64% with Modular Architecture,https://www.infoq.com/news/2026/11/agoda-modular-monolith-framework/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,Product Engineering,,2,raw
+2026-11-24,InfoQ,Claude Code Adds Experimental Code Mode to Orchestrate Tool Calls with JavaScript,https://www.infoq.com/news/2026/11/claude-code-mode/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,0,raw
+2026-11-24,InfoQ,Podcast: Simulation Can Tell You What Your Agents are Actually Doing: A Conversation with Zhou Yu,https://www.infoq.com/podcasts/simulation-agents-actually-doing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,0,raw
+2026-11-24,InfoQ,QCon San Francisco 2026: The Harness Is the New Operating System,https://www.infoq.com/news/2026/11/harness-new-operating-system/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,0,raw
+2026-11-24,InfoQ,PostgreSQL 19 Released with Online Table Repacking and Query Planning Controls,https://www.infoq.com/news/2026/11/postgresql-19-released/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global,,,0,raw
+2026-11-24,The New Stack,Anthropic’s Claude Ship lets Claude approve routine pull requests,https://thenewstack.io/anthropic-claude-ship-approvals/,,,0,raw
+2026-11-24,The New Stack,Google’s AI agents cut quantum computing costs 290-fold — now you can check their work,https://thenewstack.io/deepmind-lean-quantum-verification/,Artificial Intelligence,,3,raw
+2026-11-24,The New Stack,Z.ai ran the same 28 layers twice — and claims its 750B model can rival a 3-trillion-parameter one,https://thenewstack.io/zai-glm54-loop-transformer/,,,1,raw
+2026-11-24,The New Stack,AWS launches 5 new open decision models for AI agents,https://thenewstack.io/aws-strands-decider-v2/,Artificial Intelligence,,3,raw
+2026-11-24,The New Stack,Palo Alto and Elastic snap up AI startups. The prize? Enterprise trust and control.,https://thenewstack.io/palo-alto-applied-computer-elastic-honeyhive/,,,1,raw
+2026-11-24,The New Stack,"GPT-6.2 Astra vs. Claude Fable 5.2: Astra’s launch got mixed reviews, but it tested well here",https://thenewstack.io/gpt-6-2-astra-vs-claude-fable-5-2/,,,0,raw
+2026-11-24,The New Stack,“It is a rollercoaster ride”: Angie Jones of the Agentic AI Foundation on keeping up with AI agents,https://thenewstack.io/junior-developers-ai-agents-block/,Artificial Intelligence,,3,raw
+2026-11-24,The New Stack,"If we stop reading the code, what do we read?",https://thenewstack.io/ai-agent-code-review/,,,0,raw
+2026-11-24,The New Stack,"GPT-6.2 Sol vs. Claude Opus 5.5: Not as accurate, but still might be the better buy",https://thenewstack.io/gpt-6-2-sol-vs-claude-opus-5-5/,,,0,raw
+2026-11-24,The New Stack,Dynatrace just laid out its AI observability playbook at KubeCon. Here’s why it matters for developers.,https://thenewstack.io/ai-feature-flags-observability/,Product Engineering,,3,raw
+2026-11-24,The New Stack,"Nvidia used 20,000 training examples to fix its AI’s mistakes. Its coding score jumped.",https://thenewstack.io/nvidia-droid-harness-nemotron/,,,1,raw
+2026-11-24,The New Stack,“We are not querying like humans anymore”: OpenSearch’s Bianca Lewis on why AI agent mistakes look like successes,https://thenewstack.io/opensearch-ai-agent-observability/,Artificial Intelligence,,3,raw
+2026-11-24,The Pragmatic Engineer,The Pulse: What can we learn from the Railway hack?,https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/,,,0,raw
+2026-11-24,The GitHub Blog,The best things in open source are built together,https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/,,,0,raw
+2026-11-24,The GitHub Blog,Maintainers don’t need more AI bug reports. They need fixes.,https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/,,,1,raw
+2026-11-24,The GitHub Blog,Building the Agent Host Protocol for sessions that continue across devices,https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/,,,1,raw
+2026-11-24,AWS News Blog,AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances,https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/,,,0,raw
+2026-11-24,AWS News Blog,"Four Continents, Four New AWS Heroes: Closing Out 2026",https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/,,,0,raw
+2026-11-24,Microsoft Azure Blog,Microsoft and Oracle bring agentic AI into flow of enterprise work,https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/,Artificial Intelligence,,3,raw
+2026-11-24,Microsoft Azure Blog,Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations,https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/,Artificial Intelligence · Product Engineering,,4,raw
+2026-11-24,Microsoft Azure Blog,"Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/,,,1,raw
+2026-11-24,Microsoft Azure Blog,"Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/,Artificial Intelligence,,3,raw
+2026-11-24,Microsoft Azure Blog,Continuous improvement comes to Microsoft Foundry,https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/,,,0,raw
+2026-11-24,Microsoft Azure Blog,Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent,https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/,,,1,raw
+2026-11-24,NIST News,NIST Project Aims to Accelerate Mobile Driver’s License Adoption,https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption,,,0,raw
+2026-11-24,The Hacker News,OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching,https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html,,,1,raw
+2026-11-24,The Hacker News,Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day,https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html,Artificial Intelligence,,3,raw
+2026-11-24,The Hacker News,N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation,https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html,Security & Governance,,2,raw
+2026-11-24,The Hacker News,Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices,https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html,Product Engineering,,2,raw
+2026-11-24,The Hacker News,AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms,https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html,,,1,raw
+2026-11-24,The Hacker News,OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms,https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html,,,1,raw
+2026-11-24,The Hacker News,GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys,https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html,,,0,raw
+2026-11-24,The Hacker News,Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access,https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html,Artificial Intelligence,,3,raw
+2026-11-24,The Hacker News,Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS,https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html,Artificial Intelligence,,3,raw
+2026-11-24,The Hacker News,"WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html,,,0,raw
+2026-11-24,The Hacker News,The Path to AI Autonomy in the SOC,https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html,,,1,raw
+2026-11-24,The Hacker News,"SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html,,,0,raw
+2026-11-24,Dark Reading,Industrial Serial Gateways Broadcast That They're Insecure,https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure,,,0,raw
+2026-11-24,Dark Reading,CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal,https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal,Security & Governance,,3,raw
+2026-11-24,Dark Reading,AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes,https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes,Artificial Intelligence,,3,raw
+2026-11-24,Dark Reading,How Security Vendors Are Tackling Access-Control Challenges for AI Agents,https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges,Artificial Intelligence,,3,raw
+2026-11-24,Dark Reading,China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day,https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day,,,0,raw
+2026-11-24,Dark Reading,Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager,https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian,,,0,raw
+2026-11-24,Dark Reading,"In Security, Words Matter as Much as Tools, Maybe More",https://www.darkreading.com/cybersecurity-operations/security-words-matter,,,0,raw
+2026-11-24,Dark Reading,What We Missed: Nvidia CEO Scandal Rocks AI Industry,https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry,,,1,raw
+2026-11-24,Dark Reading,"Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools,,,1,raw
+2026-11-24,Dark Reading,Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering,https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering,,,1,raw
+2026-11-24,Dark Reading,Second Norwegian Energy Company Breached in 2 Days,https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached,Security & Governance,,2,raw
+2026-11-24,Dark Reading,"Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell,,,0,raw
+2026-11-24,Hacker News (front page),Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex,https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/,,,1,raw
+2026-11-24,Hacker News (front page),Latent Introspection: LLMs Can Detect Prior Concept Injections,https://arxiv.org/abs/2602.20031,Artificial Intelligence,,2,raw
