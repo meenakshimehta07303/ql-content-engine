@@ -61,6 +61,7 @@ def prompt(today):
     cfg = EC.CFG
     n = cfg.get("niche", {})
     pillars = [p["name"] for p in n.get("pillars", [])]
+    icp = cfg.get("icp", {})
     digests = sorted(glob.glob(os.path.join(ROOT, "scanner", "sources", "digests", "digest-*.md")))
     digest = read(digests[-1], 60000) if digests else "No digest yet."
     return f"""You build the daily topic list for {EC.SITE_NAME} ({cfg.get('brand', {}).get('name', '')}).
@@ -69,7 +70,15 @@ Pillars (use these exact names as "category"): {json.dumps(pillars)}. Never cove
 
 Make 8–12 news topics from the digest below, plus 2–4 topics with category "From your data" built from the analytics
 opportunities (best striking-distance query, biggest gap or rising query, a refresh or CTR fix). Add a "data" line to any
-news topic that matches a site query. Skip stories already covered recently unless there's a new development:
+news topic that matches a site query. Site data is shared manually: if the analytics opportunities below are empty or
+missing, make NO "From your data" topics and write "Site data: not shared yet" in "scanned".
+
+ICP fit: score every topic 0-10 with this rubric and put the result in an "icp" object. Drop topics below
+{icp.get('drop_below', 4)}. Priority comes from the score: {json.dumps(icp.get('priority_bands', {}))}.
+Rubric: {json.dumps(icp.get('rubric', []))}
+Buyer roles: {json.dumps(icp.get('roles', []))}. Focus industries: {json.dumps(icp.get('industries', []))}.
+Service pages (pick the closest one): {json.dumps(icp.get('service_pages', []))}. Regions: {json.dumps(icp.get('regions', {}))}.
+Funnel split to aim for across the list (percent): {json.dumps(icp.get('funnel_split', {}))}. Skip stories already covered recently unless there's a new development:
 {json.dumps(recent_titles())}
 
 Rules: every fact must come from the digest's source cards or a page you opened with web search, with its date and source
@@ -80,7 +89,9 @@ Reply with ONLY a JSON object, no prose, exactly this shape:
 {{"date": "{today}", "window": "Stories published …", "scanned": "what you read and what was missing",
  "topics": [{{"id": "t1", "category": "<pillar or From your data>", "priority": "Top pick|Strong|Good",
    "format": "Decode post|Deep post|LinkedIn|Reel|Refresh", "title": "…", "why": "…", "data": "optional",
-   "facts": ["…"], "angle": "…", "refs": [["Publisher — headline", "https://…"]], "fanout": ["5–7 search questions"]}}]}}
+   "facts": ["…"], "angle": "…", "refs": [["Publisher — headline", "https://…"]], "fanout": ["5–7 search questions"],
+   "icp": {{"score": 0, "role": "CEO|CTO|Founder|…", "industry": "<focus industry or Cross-industry>", "service_page": "<one service page>",
+           "funnel": "TOFU|MOFU|BOFU", "region": "USA|India|Global", "why": "one line on the fit"}}}}]}}
 
 === ANALYTICS OPPORTUNITIES (JSON) ===
 {opportunities_summary()}
@@ -116,6 +127,9 @@ def ask(text, key):
     return "".join(b.get("text", "") for b in r.get("content", []) if b.get("type") == "text")
 
 
+ICP = EC.CFG.get("icp", {})
+
+
 def parse(text, today):
     m = re.search(r"\{.*\}", text, re.S)
     if not m:
@@ -134,7 +148,20 @@ def parse(text, today):
             t["category"] = (EC.pillars() or ["From your data"])[0]
         t.setdefault("facts", []); t.setdefault("fanout", []); t.setdefault("angle", ""); t.setdefault("why", "")
         t.setdefault("priority", "Good"); t.setdefault("format", "Decode post")
+        icp = t.get("icp") if isinstance(t.get("icp"), dict) else None
+        if icp is not None:
+            try:
+                icp["score"] = max(0, min(10, int(icp.get("score", 0))))
+            except (TypeError, ValueError):
+                icp["score"] = 0
+            if icp["score"] < ICP.get("drop_below", 0):
+                continue
+            for band, floor in sorted(ICP.get("priority_bands", {}).items(), key=lambda x: -x[1]):
+                if icp["score"] >= floor:
+                    t["priority"] = band
+                    break
         keep.append(t)
+    keep.sort(key=lambda t: -(t.get("icp") or {}).get("score", 0))
     d["topics"] = keep
     d.setdefault("window", ""); d.setdefault("scanned", "")
     return d
