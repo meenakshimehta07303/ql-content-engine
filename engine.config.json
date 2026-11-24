@@ -225,5 +225,81 @@
       "url_pattern": "/blog/{slug}/"
     }
   },
-  "config_version": 2
+  "config_version": 2,
+  "icp": {
+    "_note": "Ranks every topic by fit with the ideal customer (0-10). Weights are a starting point; edit them here.",
+    "roles": [
+      "CEO",
+      "CTO",
+      "Founder",
+      "VP Engineering",
+      "CPO"
+    ],
+    "industries": [
+      "Healthtech",
+      "Fintech",
+      "Edtech",
+      "Event management",
+      "SaaS",
+      "Lifestyle",
+      "Real estate"
+    ],
+    "service_pages": [
+      "AI Strategy & Consulting",
+      "AI Workflow Automation",
+      "AI Development Services",
+      "Generative AI",
+      "Agentic AI Engineering",
+      "AI Governance & Security Services",
+      "ML & LLM Engineering",
+      "Mobile App Development",
+      "Web App Development"
+    ],
+    "regions": {
+      "USA": 2,
+      "India": 1
+    },
+    "funnel_split": {
+      "TOFU": 20,
+      "MOFU": 40,
+      "BOFU": 40
+    },
+    "rubric": [
+      {
+        "criterion": "Buyer role",
+        "max": 3,
+        "rule": "3 = a CEO, CTO or Founder would decide or act on it; 1 = only a hands-on engineer would care; 0 = developer trivia"
+      },
+      {
+        "criterion": "Industry",
+        "max": 2,
+        "rule": "2 = clearly about one of the focus industries; 1 = applies across industries; 0 = only another industry"
+      },
+      {
+        "criterion": "Service page",
+        "max": 2,
+        "rule": "2 = directly supports one Quokka Labs service page; 1 = loosely related; 0 = none"
+      },
+      {
+        "criterion": "Region",
+        "max": 2,
+        "rule": "2 = relevant to US buyers; 1 = India only; 0 = only other markets"
+      },
+      {
+        "criterion": "Funnel balance",
+        "max": 1,
+        "rule": "1 = fills a funnel stage the list is short on against funnel_split"
+      }
+    ],
+    "priority_bands": {
+      "Top pick": 8,
+      "Strong": 6,
+      "Good": 4
+    },
+    "drop_below": 4
+  },
+  "analytics": {
+    "mode": "manual",
+    "_note": "Meenakshi shares Search Console and GA4 exports manually (analytics/manual/ or in chat). Never auto-pull site data."
+  }
 }

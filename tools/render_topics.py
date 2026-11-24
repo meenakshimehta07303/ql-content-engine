@@ -21,13 +21,22 @@ CATS = EC.pillars() + ["From your data"]
 SITE = EC.SITE_NAME
 NC = 6   # colour slots; categories beyond six reuse them
 ORDER = {"Top pick": 0, "Strong": 1, "Good": 2}
-topics = sorted(d["topics"], key=lambda t: ORDER.get(t["priority"], 3))
+topics = sorted(d["topics"], key=lambda t: (ORDER.get(t["priority"], 3), -(t.get("icp") or {}).get("score", 0)))
+
+
+def icp_line(t):
+    """'ICP fit 8/10 · CTO · Fintech · Agentic AI Engineering · MOFU · USA', or '' if the topic has no ICP score."""
+    i = t.get("icp")
+    if not isinstance(i, dict):
+        return ""
+    parts = [f"ICP fit {i.get('score', '?')}/10"] + [str(i[k]) for k in ("role", "industry", "service_page", "funnel", "region") if i.get(k)]
+    return " · ".join(parts) + (f". {i['why']}" if i.get("why") else "")
 
 # ---------- markdown
 md = [f"# {SITE} — topic list, {day}", "", f"{d['scanned']} · {d['window']}", ""]
 for i, t in enumerate(topics, 1):
     md += [f"## {i}. {t['title']}", f"**{t['category']}** · {t['priority']} · Suggested format: {t['format']}", "",
-           f"**Why now:** {t['why']}", ""] + ([f"**Your data:** {t['data']}", ""] if t.get("data") else []) + ["**Key facts**"] + [f"- {f}" for f in t["facts"]] + [
+           f"**Why now:** {t['why']}", ""] + ([f"**{icp_line(t)}**", ""] if icp_line(t) else []) + ([f"**Your data:** {t['data']}", ""] if t.get("data") else []) + ["**Key facts**"] + [f"- {f}" for f in t["facts"]] + [
            "", f"**Angle:** {t['angle']}", "", "**References**"] + [f"- [{n}]({u})" for n, u in t["refs"]] + [
            "", "**Fan-out queries** (what people and AI search engines ask)"] + [f"- [{q}]({gq(q)})" for q in t["fanout"]] + [""]
 open(base + ".md", "w").write("\n".join(md))
@@ -47,6 +56,7 @@ for i, t in enumerate(topics, 1):
              f'<div style="font-size:18px;font-weight:bold;margin:4px 0 6px">{i}. {E(t["title"])}</div>'
              f'<div style="font-size:13px;color:{MUT}">Suggested format: {E(t["format"])}</div>'
              f'<p style="font-size:14px"><b>Why now:</b> {E(t["why"])}</p>'
+             + (f'<p style="font-size:13px;border-left:3px solid {ACC};padding:4px 10px"><b>{E(icp_line(t))}</b></p>' if icp_line(t) else "")
              + (f'<p style="font-size:14px;background:#FBEFD9;padding:8px 10px;border-radius:4px"><b>Your data:</b> {E(t["data"])}</p>' if t.get("data") else "") +
              '<p style="font-size:14px;margin-bottom:4px"><b>Key facts</b></p><ul style="font-size:14px;margin-top:0">' + "".join(f"<li>{E(f)}</li>" for f in t["facts"]) + "</ul>"
              f'<p style="font-size:14px"><b>Angle:</b> {E(t["angle"])}</p>'
@@ -54,7 +64,7 @@ for i, t in enumerate(topics, 1):
              "".join(f'<li><a href="{E(u)}" style="color:#1A5FB4">{E(n)}</a></li>' for n, u in t["refs"]) + "</ul>"
              '<p style="font-size:14px;margin-bottom:4px"><b>Fan-out queries</b></p><p style="font-size:13px;margin-top:0">' +
              " · ".join(f'<a href="{gq(q)}" style="color:#1A5FB4">{E(q)}</a>' for q in t["fanout"]) + "</p>")
-e.append(f'<p style="font-size:12px;color:{MUT};margin-top:24px">Facts come from the linked sources; open each before publishing. Built by Content Engine from your sources and your Search Console + GA4 data.</p></div></div>')
+e.append(f'<p style="font-size:12px;color:{MUT};margin-top:24px">Facts come from the linked sources; open each before publishing. Built by Content Engine from your sources, the ICP rubric and any Search Console + GA4 data you shared.</p></div></div>')
 open(base + ".email.html", "w").write("".join(e))
 
 # ---------- page (artifact)
@@ -65,7 +75,7 @@ for i, t in enumerate(topics, 1):
     cards.append(f'''<article class="topic" id="{t["id"]}" data-cat="{cat_f}">
 <header class="th"><span class="cat c{cat_i}">{E(t["category"])}</span><span class="pri p{ORDER.get(t["priority"],3)}">{E(t["priority"])}</span><span class="fmt">{E(t["format"])}</span></header>
 <h2><span class="n">{i:02d}</span>{E(t["title"])}</h2>
-<p class="why">{E(t["why"])}</p>{f'<p class="data"><b>Your data</b> {E(t["data"])}</p>' if t.get("data") else ""}
+<p class="why">{E(t["why"])}</p>{f'<p class="data"><b>ICP</b> {E(icp_line(t))}</p>' if icp_line(t) else ""}{f'<p class="data"><b>Your data</b> {E(t["data"])}</p>' if t.get("data") else ""}
 <div class="cols">
 <section><h3>Key facts</h3><ul class="facts">{"".join(f"<li>{E(f)}</li>" for f in t["facts"])}</ul>
 <p class="angle"><b>Angle</b> {E(t["angle"])}</p></section>
