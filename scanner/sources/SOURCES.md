@@ -3,7 +3,7 @@
 Every source, grouped by category: what it's for and how it did on the last run.
 This file is rewritten automatically after each run. To add or remove a source, edit `sources.json` in this folder.
 
-**Last run:** 2026-11-24 11:28 UTC · **Scanned automatically:** 40 of 41 working · **Check manually:** 10
+**Last run:** 2026-11-24 11:31 UTC · **Scanned automatically:** 40 of 40 working · **Check manually:** 11
 
 ## Artificial Intelligence
 
@@ -16,14 +16,14 @@ This file is rewritten automatically after each run. To add or remove a source, 
 | 5 | [LangChain Blog](https://blog.langchain.com/) | Agents, RAG and LLM app engineering | 🟢 working | 100 | 2026-11-23 | 0 |
 | 6 | [Simon Willison](https://simonwillison.net/) | Hands-on LLM engineering and prompt injection | 🟢 working | 30 | 2026-11-24 | 0 |
 | 7 | [Latent Space](https://www.latent.space/) | AI engineering practice and interviews | 🟢 working | 20 | 2026-11-24 | 0 |
-| 8 | [The Decoder](https://the-decoder.com/) | Daily AI news with business context | 🟢 working | 10 | 2026-11-23 | 0 |
+| 8 | [The Decoder](https://the-decoder.com/) | Daily AI news with business context | 🟢 working | 10 | 2026-11-24 | 1 |
 | 9 | [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/) | AI funding, launches and enterprise deals | 🟢 working | 20 | 2026-11-23 | 0 |
 
 ## Product Engineering
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-11-24 | 1 |
+| 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-11-24 | 0 |
 | 11 | [The New Stack](https://thenewstack.io/) | Cloud-native, platform engineering and AI infra | 🟢 working | 26 | 2026-11-23 | 0 |
 | 12 | [Martin Fowler](https://martinfowler.com/) | Architecture, modernization and refactoring | 🟢 working | 30 | 2026-11-20 | 0 |
 | 13 | [The Pragmatic Engineer](https://blog.pragmaticengineer.com/) | How engineering teams build and ship | 🟢 working | 15 | 2026-11-19 | 0 |
@@ -59,7 +59,7 @@ This file is rewritten automatically after each run. To add or remove a source, 
 |---|---|---|---|---|---|---|
 | 29 | [McKinsey QuantumBlack Insights](https://www.mckinsey.com/capabilities/quantumblack/our-insights) | Enterprise AI adoption surveys and data for CEO-level proof | 🟢 working · on-topic stories only | 19 |  | 0 |
 | 30 | [MIT Sloan Management Review](https://sloanreview.mit.edu/) | Research-backed AI strategy for executives | 🟢 working · on-topic stories only | 6 | 2026-11-02 | 0 |
-| 31 | [Harvard Business Review](https://hbr.org/) | Executive view on AI, technology and transformation | 🔴 URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of  · on-topic stories only |  |  |  |
+| 31 | [Harvard Business Review](https://hbr.org/) | Executive view on AI, technology and transformation (blocks automated scans: open it yourself) | 📌 check manually (no feed) |  |  |  |
 | 32 | [Gartner Newsroom](https://www.gartner.com/en/newsroom) | Dated forecasts and survey stats on AI and IT spending (no public feed: open it yourself) | 📌 check manually (no feed) |  |  |  |
 | 33 | [Deloitte AI Institute](https://www2.deloitte.com/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html) | State of AI in the enterprise reports (no public feed: open it yourself) | 📌 check manually (no feed) |  |  |  |
 | 34 | [Menlo Ventures](https://menlovc.com/perspective/) | State of enterprise generative AI market reports | 🟢 working · on-topic stories only | 3 | 2026-11-16 | 0 |
@@ -71,8 +71,8 @@ This file is rewritten automatically after each run. To add or remove a source, 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
 | 37 | [Healthcare IT News](https://www.healthcareitnews.com/) | AI and IT in US healthcare providers (blocks automated scans: open it yourself) | 📌 check manually (no feed) |  |  |  |
-| 38 | [HIT Consultant](https://hitconsultant.net/) | US health IT, digital health and AI news | 🟢 working · on-topic stories only | 7 | 2026-11-23 | 7 |
-| 39 | [Fierce Healthcare](https://www.fiercehealthcare.com/) | US health system and health tech news | 🟢 working · on-topic stories only | 4 |  | 4 |
+| 38 | [HIT Consultant](https://hitconsultant.net/) | US health IT, digital health and AI news | 🟢 working · on-topic stories only | 7 | 2026-11-23 | 0 |
+| 39 | [Fierce Healthcare](https://www.fiercehealthcare.com/) | US health system and health tech news | 🟢 working · on-topic stories only | 4 |  | 0 |
 
 ## Industry: Fintech (USA)
 
@@ -84,7 +84,7 @@ This file is rewritten automatically after each run. To add or remove a source, 
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 41 | [Finextra](https://www.finextra.com/) | Global fintech and banking technology news | 🟢 working · on-topic stories only | 13 | 2027-01-19 | 9 |
+| 41 | [Finextra](https://www.finextra.com/) | Global fintech and banking technology news | 🟢 working · on-topic stories only | 13 | 2027-01-19 | 0 |
 
 ## Industry: Edtech (USA)
 
@@ -117,8 +117,8 @@ This file is rewritten automatically after each run. To add or remove a source, 
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 49 | [Inc42](https://inc42.com/) | Indian startups: fintech, healthtech, edtech, SaaS | 🟢 working · on-topic stories only | 7 | 2026-11-24 | 1 |
-| 50 | [Analytics India Magazine](https://analyticsindiamag.com/) | AI adoption in Indian enterprises | 🟢 working | 50 | 2026-11-24 | 1 |
-| 51 | [MediaNama](https://www.medianama.com/) | Indian tech policy incl. DPDP and AI regulation | 🟢 working · on-topic stories only | 3 | 2026-11-24 | 1 |
+| 49 | [Inc42](https://inc42.com/) | Indian startups: fintech, healthtech, edtech, SaaS | 🟢 working · on-topic stories only | 7 | 2026-11-24 | 0 |
+| 50 | [Analytics India Magazine](https://analyticsindiamag.com/) | AI adoption in Indian enterprises | 🟢 working | 50 | 2026-11-24 | 0 |
+| 51 | [MediaNama](https://www.medianama.com/) | Indian tech policy incl. DPDP and AI regulation | 🟢 working · on-topic stories only | 3 | 2026-11-24 | 0 |
 
 **Status key:** 🟢 working · 🟡 reachable but no articles found (check the address or filter) · 🔴 failed (blocked, moved, or wrong address) · 📌 no feed, so open it yourself (dashboards, paid sites) · "AI stories only" = a general news site where only AI-related stories are kept
