@@ -246,8 +246,8 @@
     "category": "Buyer research & data",
     "why": "Enterprise AI adoption surveys and data for CEO-level proof",
     "site": "https://www.mckinsey.com/capabilities/quantumblack/our-insights",
-    "type": "auto",
-    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights",
+    "type": "rss",
+    "url": "https://www.mckinsey.com/rss",
     "topic_only": true
   },
   {
@@ -255,8 +255,8 @@
     "category": "Buyer research & data",
     "why": "Research-backed AI strategy for executives",
     "site": "https://sloanreview.mit.edu/",
-    "type": "auto",
-    "url": "https://sloanreview.mit.edu/",
+    "type": "rss",
+    "url": "http://feeds.feedburner.com/mitsmr",
     "topic_only": true
   },
   {
@@ -264,7 +264,7 @@
     "category": "Buyer research & data",
     "why": "Executive view on AI, technology and transformation",
     "site": "https://hbr.org/",
-    "type": "auto",
+    "type": "manual",
     "url": "https://hbr.org/",
     "topic_only": true
   },
@@ -273,7 +273,7 @@
     "category": "Buyer research & data",
     "why": "Dated forecasts and survey stats on AI and IT spending",
     "site": "https://www.gartner.com/en/newsroom",
-    "type": "auto",
+    "type": "manual",
     "url": "https://www.gartner.com/en/newsroom",
     "topic_only": true
   },
@@ -282,17 +282,18 @@
     "category": "Buyer research & data",
     "why": "State of AI in the enterprise reports",
     "site": "https://www2.deloitte.com/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html",
-    "type": "auto",
-    "url": "https://www2.deloitte.com/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html",
-    "topic_only": true
+    "type": "sitemap",
+    "url": "https://www2.deloitte.com/sitemap_index.xml",
+    "topic_only": true,
+    "include": "/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html/"
   },
   {
     "name": "Menlo Ventures",
     "category": "Buyer research & data",
     "why": "State of enterprise generative AI market reports",
     "site": "https://menlovc.com/perspective/",
-    "type": "auto",
-    "url": "https://menlovc.com/perspective/",
+    "type": "rss",
+    "url": "https://menlovc.com/feed",
     "topic_only": true
   },
   {
@@ -300,24 +301,26 @@
     "category": "Buyer research & data",
     "why": "Enterprise AI adoption and CIO surveys",
     "site": "https://a16z.com/enterprise/",
-    "type": "auto",
-    "url": "https://a16z.com/enterprise/",
-    "topic_only": true
+    "type": "sitemap",
+    "url": "https://a16z.com/sitemap_index.xml",
+    "topic_only": true,
+    "include": "/enterprise/"
   },
   {
     "name": "Stanford AI Index",
     "category": "Buyer research & data",
     "why": "Annual AI index: adoption, cost and capability data",
     "site": "https://hai.stanford.edu/ai-index",
-    "type": "auto",
-    "url": "https://hai.stanford.edu/ai-index"
+    "type": "sitemap",
+    "url": "https://hai.stanford.edu/sitemap.xml",
+    "include": "/ai-index/"
   },
   {
     "name": "Healthcare IT News",
     "category": "Industry: Healthtech (USA)",
     "why": "AI and IT in US healthcare providers",
     "site": "https://www.healthcareitnews.com/",
-    "type": "auto",
+    "type": "manual",
     "url": "https://www.healthcareitnews.com/",
     "topic_only": true
   },
@@ -326,7 +329,7 @@
     "category": "Industry: Healthtech (USA)",
     "why": "US health system and health tech news",
     "site": "https://www.fiercehealthcare.com/",
-    "type": "auto",
+    "type": "manual",
     "url": "https://www.fiercehealthcare.com/",
     "topic_only": true
   },
@@ -335,8 +338,8 @@
     "category": "Industry: Fintech (USA)",
     "why": "AI and digital in US banking and fintech",
     "site": "https://thefinancialbrand.com/",
-    "type": "auto",
-    "url": "https://thefinancialbrand.com/",
+    "type": "sitemap",
+    "url": "https://thefinancialbrand.com/sitemap_index.xml",
     "topic_only": true
   },
   {
@@ -344,7 +347,7 @@
     "category": "Industry: Fintech",
     "why": "Global fintech and banking technology news",
     "site": "https://www.finextra.com/",
-    "type": "auto",
+    "type": "manual",
     "url": "https://www.finextra.com/",
     "topic_only": true
   },
@@ -353,8 +356,8 @@
     "category": "Industry: Edtech (USA)",
     "why": "Edtech and AI in US education",
     "site": "https://www.edsurge.com/",
-    "type": "auto",
-    "url": "https://www.edsurge.com/",
+    "type": "rss",
+    "url": "https://www.edsurge.com/feed",
     "topic_only": true
   },
   {
@@ -362,8 +365,8 @@
     "category": "Industry: Real estate (USA)",
     "why": "Proptech and AI in commercial real estate",
     "site": "https://www.propmodo.com/",
-    "type": "auto",
-    "url": "https://www.propmodo.com/",
+    "type": "rss",
+    "url": "https://propmodo.com/feed/",
     "topic_only": true
   },
   {
@@ -371,8 +374,8 @@
     "category": "Industry: Real estate (USA)",
     "why": "US residential real estate and mortgage tech",
     "site": "https://www.housingwire.com/",
-    "type": "auto",
-    "url": "https://www.housingwire.com/",
+    "type": "rss",
+    "url": "https://www.housingwire.com/feed/",
     "topic_only": true
   },
   {
@@ -380,8 +383,8 @@
     "category": "Industry: Event management",
     "why": "Event industry technology and AI",
     "site": "https://meetings.skift.com/",
-    "type": "auto",
-    "url": "https://meetings.skift.com/",
+    "type": "rss",
+    "url": "https://meetings.skift.com/feed",
     "topic_only": true
   },
   {
@@ -389,8 +392,8 @@
     "category": "Industry: Event management",
     "why": "Event planning and event tech (US)",
     "site": "https://www.bizbash.com/",
-    "type": "auto",
-    "url": "https://www.bizbash.com/",
+    "type": "rss",
+    "url": "https://www.bizbash.com/rss.xml",
     "topic_only": true
   },
   {
@@ -398,7 +401,7 @@
     "category": "Quality engineering",
     "why": "QA and test automation practice (AI-Powered QA Automation solution)",
     "site": "https://www.ministryoftesting.com/",
-    "type": "auto",
+    "type": "manual",
     "url": "https://www.ministryoftesting.com/",
     "topic_only": true
   },
@@ -407,8 +410,8 @@
     "category": "India (secondary)",
     "why": "Indian startups: fintech, healthtech, edtech, SaaS",
     "site": "https://inc42.com/",
-    "type": "auto",
-    "url": "https://inc42.com/",
+    "type": "rss",
+    "url": "https://inc42.com/feed/",
     "topic_only": true
   },
   {
@@ -416,16 +419,16 @@
     "category": "India (secondary)",
     "why": "AI adoption in Indian enterprises",
     "site": "https://analyticsindiamag.com/",
-    "type": "auto",
-    "url": "https://analyticsindiamag.com/"
+    "type": "rss",
+    "url": "https://analyticsindiamag.com/feed"
   },
   {
     "name": "MediaNama",
     "category": "India (secondary)",
     "why": "Indian tech policy incl. DPDP and AI regulation",
     "site": "https://www.medianama.com/",
-    "type": "auto",
-    "url": "https://www.medianama.com/",
+    "type": "rss",
+    "url": "https://www.medianama.com/feed/",
     "topic_only": true
   }
 ]
