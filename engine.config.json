@@ -1,0 +1,174 @@
+{
+  "brand": {
+    "name": "Quokka Labs",
+    "site": "https://quokkalabs.com",
+    "site_name": "quokkalabs.com",
+    "tagline": "B2B SaaS growth",
+    "handles": {
+      "linkedin": "",
+      "instagram": "",
+      "x": "",
+      "youtube": "",
+      "newsletter": "",
+      "medium": ""
+    }
+  },
+  "author": {
+    "name": "Meenakshi Mehta",
+    "role_line": "Quokka Labs is an AI-native engineering and solutions company that helps startups and growing enterprises build, modernize, and scale digital products and business workflows using AI and technology.",
+    "bio": "Meenakshi Mehta Quokka Labs is an AI-native engineering and solutions company that helps startups and growing enterprises build, modernize, and scale digital products and business workflows using AI and technology. and writes at quokkalabs.com.",
+    "work_context": "Quokka Labs is an AI-native engineering and solutions company that helps startups and growing enterprises build, modernize, and scale digital products and business workflows using AI and technology.",
+    "confidential": []
+  },
+  "niche": {
+    "preset": "b2b-saas",
+    "summary": "How B2B software companies grow: product-led growth, sales, pricing, marketing and retention",
+    "audience": "SaaS founders, product managers, growth, marketing and sales leaders",
+    "region": "",
+    "language": "English",
+    "pillars": [
+      {
+        "name": "Product-led growth",
+        "covers": "Activation, onboarding, freemium and trials, product analytics"
+      },
+      {
+        "name": "Pricing & packaging",
+        "covers": "Pricing models, usage-based pricing, discounting, price increases"
+      },
+      {
+        "name": "Sales & GTM",
+        "covers": "Outbound, sales-led motions, partnerships, ICP and positioning"
+      },
+      {
+        "name": "Marketing & demand",
+        "covers": "Demand gen, content, SEO, paid, events, brand"
+      },
+      {
+        "name": "Retention & expansion",
+        "covers": "Churn, NRR, customer success, expansion revenue"
+      }
+    ],
+    "out_of_scope": [
+      "Consumer app news",
+      "Crypto and trading"
+    ],
+    "out_of_scope_goes_to": ""
+  },
+  "channels": {
+    "blog": true,
+    "linkedin": true,
+    "instagram": true,
+    "facebook_mirror": false,
+    "youtube_shorts": false,
+    "x": false,
+    "medium": true,
+    "newsletter": true
+  },
+  "cadence": {
+    "timezone": "Asia/Kolkata",
+    "deep_posts_per_week": 1,
+    "decode_posts_per_week": 3,
+    "linkedin_per_week": 5,
+    "instagram_per_day": 1,
+    "times": {
+      "analytics": "07:45",
+      "scan": "08:00",
+      "topic_list": "10:15",
+      "email": "11:00",
+      "seo_audit": "Mon 07:00"
+    }
+  },
+  "voice": {
+    "description": "Practical, clear and direct, proof-led; a practitioner explaining to a smart peer",
+    "banned_phrases": [
+      "In today's fast-paced world",
+      "delve",
+      "leverage",
+      "navigate the landscape",
+      "game-changer",
+      "unlock",
+      "unleash",
+      "revolutionize",
+      "seamless",
+      "it's important to note",
+      "In conclusion",
+      "let's dive in"
+    ]
+  },
+  "cta": {
+    "mid": "Read a related post on the site, or join the newsletter",
+    "end": "Subscribe to the weekly newsletter"
+  },
+  "colors": {
+    "ink": "#16161E",
+    "accent": "#F5A623",
+    "paper": "#FAF7F2"
+  },
+  "hashtags": {
+    "A": [
+      "#saas",
+      "#b2b",
+      "#startups",
+      "#productledgrowth",
+      "#growth"
+    ],
+    "B": [
+      "#pricing",
+      "#gtm",
+      "#sales",
+      "#founders",
+      "#saasmarketing"
+    ],
+    "C": [
+      "#customersuccess",
+      "#churn",
+      "#b2bmarketing",
+      "#plg",
+      "#revenue"
+    ]
+  },
+  "seo_audit": {
+    "max_pages": 200,
+    "delay": 0.5,
+    "exclude": [
+      "/tag/",
+      "/author/",
+      "?replytocom",
+      "/page/"
+    ],
+    "pagespeed": false,
+    "check_external": false,
+    "render_js": false
+  },
+  "integrations": {
+    "_note": "true = you've connected it in Claude (claude.ai → Settings → Connectors) or set its GitHub secrets. Skills use it only when true.",
+    "notion": false,
+    "openseo": false,
+    "wordpress": false,
+    "postzen": false,
+    "canva": false,
+    "google_drive": false
+  },
+  "ai_visibility": {
+    "prompts": [],
+    "competitors": []
+  },
+  "publishing": {
+    "platform": "wordpress",
+    "static_site": {
+      "repo_path": "",
+      "content_dir": "content/blog",
+      "format": "markdown",
+      "front_matter": "yaml",
+      "filename": "{date}-{slug}.md",
+      "images_dir": "public/images/blog",
+      "url_pattern": "/blog/{slug}/"
+    }
+  },
+  "config_version": 2,
+  "_setup": {
+    "mode": "quick",
+    "date": "2026-11-24",
+    "note": "Quick setup for Meenakshi. Re-run setup/init.py or ask Claude to fill in handles, voice, bio and channels."
+  }
+}

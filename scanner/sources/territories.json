@@ -1,0 +1,90 @@
+{
+  "top_label": "stories in your pillars",
+  "order": [
+    "Product-led growth",
+    "Pricing & packaging",
+    "Sales & GTM",
+    "Marketing & demand",
+    "Retention & expansion"
+  ],
+  "keywords": {
+    "Product-led growth": [
+      "product-led",
+      "plg",
+      "onboarding",
+      "activation",
+      "freemium",
+      "free trial",
+      "self-serve",
+      "product analytics",
+      "time to value",
+      "aha moment"
+    ],
+    "Pricing & packaging": [
+      "pricing",
+      "price increase",
+      "usage-based",
+      "seat-based",
+      "packaging",
+      "discount",
+      "monetiz",
+      "willingness to pay",
+      "tier",
+      "prices",
+      "price "
+    ],
+    "Sales & GTM": [
+      "sales",
+      "outbound",
+      "pipeline",
+      "gtm",
+      "go-to-market",
+      "icp",
+      "positioning",
+      "sdr",
+      "account executive",
+      "enterprise deal",
+      "partner"
+    ],
+    "Marketing & demand": [
+      "demand gen",
+      "marketing",
+      "content",
+      "seo",
+      "paid",
+      "linkedin ads",
+      "webinar",
+      "event",
+      "brand",
+      "lead"
+    ],
+    "Retention & expansion": [
+      "churn",
+      "retention",
+      "net revenue retention",
+      "nrr",
+      "expansion",
+      "upsell",
+      "customer success",
+      "renewal",
+      "ltv"
+    ]
+  },
+  "topic_terms": [
+    "saas",
+    "software",
+    "startup",
+    "b2b",
+    "arr",
+    "mrr",
+    "founder",
+    "revenue",
+    "growth",
+    "customer"
+  ],
+  "boost_terms": [
+    "ai",
+    "agent",
+    "llm"
+  ]
+}
