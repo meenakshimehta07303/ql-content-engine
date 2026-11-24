@@ -264,14 +264,14 @@
     "category": "Buyer research & data",
     "why": "Executive view on AI, technology and transformation",
     "site": "https://hbr.org/",
-    "type": "manual",
-    "url": "https://hbr.org/",
+    "type": "rss",
+    "url": "https://feeds.hbr.org/harvardbusiness",
     "topic_only": true
   },
   {
     "name": "Gartner Newsroom",
     "category": "Buyer research & data",
-    "why": "Dated forecasts and survey stats on AI and IT spending",
+    "why": "Dated forecasts and survey stats on AI and IT spending (no public feed: open it yourself)",
     "site": "https://www.gartner.com/en/newsroom",
     "type": "manual",
     "url": "https://www.gartner.com/en/newsroom",
@@ -280,10 +280,10 @@
   {
     "name": "Deloitte AI Institute",
     "category": "Buyer research & data",
-    "why": "State of AI in the enterprise reports",
+    "why": "State of AI in the enterprise reports (no public feed: open it yourself)",
     "site": "https://www2.deloitte.com/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html",
-    "type": "sitemap",
-    "url": "https://www2.deloitte.com/sitemap_index.xml",
+    "type": "manual",
+    "url": "https://www2.deloitte.com/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html",
     "topic_only": true,
     "include": "/us/en/pages/deloitte-analytics/topics/deloitte-ai-institute.html/"
   },
@@ -318,10 +318,19 @@
   {
     "name": "Healthcare IT News",
     "category": "Industry: Healthtech (USA)",
-    "why": "AI and IT in US healthcare providers",
+    "why": "AI and IT in US healthcare providers (blocks automated scans: open it yourself)",
     "site": "https://www.healthcareitnews.com/",
     "type": "manual",
     "url": "https://www.healthcareitnews.com/",
+    "topic_only": true
+  },
+  {
+    "name": "HIT Consultant",
+    "category": "Industry: Healthtech (USA)",
+    "why": "US health IT, digital health and AI news",
+    "site": "https://hitconsultant.net/",
+    "type": "rss",
+    "url": "https://hitconsultant.net/feed/",
     "topic_only": true
   },
   {
@@ -329,8 +338,8 @@
     "category": "Industry: Healthtech (USA)",
     "why": "US health system and health tech news",
     "site": "https://www.fiercehealthcare.com/",
-    "type": "manual",
-    "url": "https://www.fiercehealthcare.com/",
+    "type": "rss",
+    "url": "https://www.fiercehealthcare.com/feed",
     "topic_only": true
   },
   {
@@ -347,8 +356,8 @@
     "category": "Industry: Fintech",
     "why": "Global fintech and banking technology news",
     "site": "https://www.finextra.com/",
-    "type": "manual",
-    "url": "https://www.finextra.com/",
+    "type": "rss",
+    "url": "https://www.finextra.com/rss/headlines.aspx",
     "topic_only": true
   },
   {
@@ -399,10 +408,19 @@
   {
     "name": "Ministry of Testing",
     "category": "Quality engineering",
-    "why": "QA and test automation practice (AI-Powered QA Automation solution)",
+    "why": "QA and test automation practice (AI-Powered QA Automation solution) (no public feed: open it yourself)",
     "site": "https://www.ministryoftesting.com/",
     "type": "manual",
     "url": "https://www.ministryoftesting.com/",
+    "topic_only": true
+  },
+  {
+    "name": "Software Testing Magazine",
+    "category": "Quality engineering",
+    "why": "Software testing and QA automation news (AI-Powered QA Automation solution)",
+    "site": "https://www.softwaretestingmagazine.com/",
+    "type": "rss",
+    "url": "https://www.softwaretestingmagazine.com/feed/",
     "topic_only": true
   },
   {
