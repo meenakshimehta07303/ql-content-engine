@@ -37,7 +37,8 @@
     "category": "Artificial Intelligence",
     "why": "Agents, RAG and LLM app engineering",
     "site": "https://blog.langchain.com/",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://blog.langchain.com/"
   },
   {
     "name": "Simon Willison",
@@ -76,56 +77,64 @@
     "category": "Product Engineering",
     "why": "Software architecture and engineering practice",
     "site": "https://www.infoq.com/",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://www.infoq.com/"
   },
   {
     "name": "The New Stack",
     "category": "Product Engineering",
     "why": "Cloud-native, platform engineering and AI infra",
     "site": "https://thenewstack.io/",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://thenewstack.io/"
   },
   {
     "name": "Martin Fowler",
     "category": "Product Engineering",
     "why": "Architecture, modernization and refactoring",
     "site": "https://martinfowler.com/",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://martinfowler.com/"
   },
   {
     "name": "The Pragmatic Engineer",
     "category": "Product Engineering",
     "why": "How engineering teams build and ship",
     "site": "https://blog.pragmaticengineer.com/",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://blog.pragmaticengineer.com/"
   },
   {
     "name": "The GitHub Blog",
     "category": "Product Engineering",
     "why": "AI-assisted development and DevOps",
     "site": "https://github.blog/",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://github.blog/"
   },
   {
     "name": "AWS News Blog",
     "category": "Product Engineering",
     "why": "AWS cloud and AI service launches",
     "site": "https://aws.amazon.com/blogs/aws/",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://aws.amazon.com/blogs/aws/"
   },
   {
     "name": "Google Cloud Blog",
     "category": "Product Engineering",
     "why": "Google Cloud, Vertex AI and data platform news",
     "site": "https://cloud.google.com/blog",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://cloud.google.com/blog"
   },
   {
     "name": "Microsoft Azure Blog",
     "category": "Product Engineering",
     "why": "Azure cloud and Azure AI launches",
     "site": "https://azure.microsoft.com/en-us/blog/",
-    "type": "auto"
+    "type": "auto",
+    "url": "https://azure.microsoft.com/en-us/blog/"
   },
   {
     "name": "OWASP GenAI Security Project",
@@ -150,7 +159,8 @@
     "why": "AI governance, privacy and regulation (EU AI Act, DPDP)",
     "site": "https://iapp.org/news/",
     "type": "auto",
-    "topic_only": true
+    "topic_only": true,
+    "url": "https://iapp.org/news/"
   },
   {
     "name": "Lakera Blog",
