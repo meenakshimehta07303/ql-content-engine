@@ -33,7 +33,7 @@ def icp_line(t):
     return " · ".join(parts) + (f". {i['why']}" if i.get("why") else "")
 
 # ---------- markdown
-md = [f"# {SITE} — topic list, {day}", "", f"{d['scanned']} · {d['window']}", ""]
+md = [f"# {SITE} topic list: {day}", "", f"{d['scanned']} · {d['window']}", ""]
 for i, t in enumerate(topics, 1):
     md += [f"## {i}. {t['title']}", f"**{t['category']}** · {t['priority']} · Suggested format: {t['format']}", "",
            f"**Why now:** {t['why']}", ""] + ([f"**{icp_line(t)}**", ""] if icp_line(t) else []) + ([f"**Your data:** {t['data']}", ""] if t.get("data") else []) + ["**Key facts**"] + [f"- {f}" for f in t["facts"]] + [
@@ -49,7 +49,7 @@ e = [f'<div style="font-family:Arial,Helvetica,sans-serif;color:{INK};max-width:
      f'<div style="font-size:22px;font-weight:bold;margin-top:4px">{E(day)}</div><div style="font-size:13px;color:#C9C6BF;margin-top:4px">{E(d["scanned"])} · {E(d["window"])}</div></div>',
      f'<div style="padding:8px 24px 24px;border:1px solid #E4E2DC;border-top:0">']
 e.append('<p style="font-size:14px;margin:16px 0 4px"><b>Today\'s list</b></p><ol style="font-size:14px;padding-left:20px;margin:0 0 8px">' +
-         "".join(f'<li><a href="#{t["id"]}" style="color:{INK}">{E(t["title"])}</a> <span style="color:{MUT}">— {E(t["priority"])}</span></li>' for t in topics) + "</ol>")
+         "".join(f'<li><a href="#{t["id"]}" style="color:{INK}">{E(t["title"])}</a> <span style="color:{MUT}">· {E(t["priority"])}</span></li>' for t in topics) + "</ol>")
 for i, t in enumerate(topics, 1):
     e.append(f'<hr style="border:0;border-top:1px solid #E4E2DC;margin:20px 0"><a name="{t["id"]}"></a>'
              f'<div style="font-size:12px;color:{AMB};font-weight:bold;letter-spacing:.5px">{E(t["category"].upper())} · {E(t["priority"].upper())}</div>'
