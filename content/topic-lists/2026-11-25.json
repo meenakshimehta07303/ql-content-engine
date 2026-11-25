@@ -1,0 +1,413 @@
+{
+  "date": "2026-11-25",
+  "window": "Stories published 18 to 24 Nov 2026",
+  "scanned": "Today's 8:30 IST digest was not in the repo, so this list uses the newest digest (24 Nov) and fuel inbox rows from 24 Nov, skipping stories used on 24 Nov. Source pages could not be reopened this run (web fetch was blocked), so facts come from the scanner's source cards and headlines; open each link before writing. Site data: not shared yet.",
+  "topics": [
+    {
+      "id": "t1",
+      "category": "Artificial Intelligence",
+      "priority": "Top pick",
+      "format": "Deep post + LinkedIn",
+      "title": "Your bank already knows its customers. Can a governed AI agent turn that into growth?",
+      "why": "Fintech leaders sit on rich customer data but struggle to act on it; agentic AI is being pitched as the bridge, with governance as the condition.",
+      "facts": [
+        "The Financial Brand (19 Nov 2026) argues agentic AI may surface customer insight hidden in bank data, but only with the right governance and controls.",
+        "More than 60% of U.S. card issuers and fintechs surveyed by PYMNTS Intelligence said rewards programs increased total spending, and 66% reported increased card use (cited by The Financial Brand, 19 Nov 2026).",
+        "Top-performing loyalty programs can raise annual revenue from customers who redeem rewards by 15% to 25%, per a McKinsey analysis cited by The Financial Brand (19 Nov 2026)."
+      ],
+      "angle": "Solution-first: the agent is the easy part. The design work is consent, data boundaries and an approval step before any offer reaches a customer. Show the architecture a US fintech CTO can take to the risk committee.",
+      "refs": [
+        [
+          "The Financial Brand: Banks Know Your Customers. Why Is It So Hard to Turn Knowledge into Growth?",
+          "https://thefinancialbrand.com/news/artificial-intelligence-banking/banks-know-their-customers-why-is-it-so-hard-to-turn-that-knowledge-into-growth-200783"
+        ]
+      ],
+      "fanout": [
+        "how can banks use agentic AI for personalization",
+        "agentic AI governance in banking",
+        "AI agents for customer growth fintech",
+        "how to use customer data with AI safely in financial services",
+        "AI-driven loyalty programs banks"
+      ],
+      "icp": {
+        "score": 9,
+        "role": "CTO",
+        "industry": "Fintech",
+        "service_page": "Agentic AI Engineering",
+        "funnel": "MOFU",
+        "region": "USA",
+        "why": "A fintech CEO or CTO decides whether to put agents on customer data; governance framing matches the US buyer's risk lens."
+      }
+    },
+    {
+      "id": "t2",
+      "category": "Artificial Intelligence",
+      "priority": "Top pick",
+      "format": "Decode post + Reel",
+      "title": "Before you trust an AI vendor's benchmark, run your own eval",
+      "why": "Buyers choosing models and AI vendors are leaning on scores almost nobody verifies; an in-house eval is the surest guard against a bad pick.",
+      "facts": [
+        "98.2% of model-benchmark scores are reported by only one party (Hugging Face Blog, 23 Nov 2026).",
+        "In the same post, accuracy varied by up to 29.9 percentage points (Hugging Face Blog, 23 Nov 2026).",
+        "The Hugging Face hub hosts around 3,500 eval leaderboards and about 17,000 eval datasets, roughly 16x growth in a year (Hugging Face Blog, 23 Nov 2026)."
+      ],
+      "angle": "Give the CTO a one-page eval plan: 50 real tasks from your own workflows, a pass bar agreed with the business owner, and a re-run on every model change. Proof over leaderboards.",
+      "refs": [
+        [
+          "Hugging Face Blog: How to build and maintain an agentic evaluation",
+          "https://huggingface.co/blog/agentic-evals"
+        ]
+      ],
+      "fanout": [
+        "how to evaluate an AI agent before deployment",
+        "are LLM benchmarks reliable",
+        "how to build an AI evaluation set for my company",
+        "AI vendor evaluation checklist CTO",
+        "agentic evaluation best practices"
+      ],
+      "icp": {
+        "score": 9,
+        "role": "CTO",
+        "industry": "SaaS",
+        "service_page": "ML & LLM Engineering",
+        "funnel": "BOFU",
+        "region": "USA",
+        "why": "A CTO or CPO picking an AI vendor acts on this directly; it leads straight to a build or assessment conversation."
+      }
+    },
+    {
+      "id": "t3",
+      "category": "Artificial Intelligence",
+      "priority": "Top pick",
+      "format": "Deep post + LinkedIn",
+      "title": "The company knowledge layer is what limits your AI agents",
+      "why": "Founders are buying agents but not maintaining the context they run on; two widely read pieces this week describe the same fix.",
+      "facts": [
+        "Tomasz Tunguz (22 Nov 2026) says the best teams now build software factories made of context, agent, trace and curator, and that Notion and LangChain described the same four-step loop on 21 Nov.",
+        "Tunguz: \"This structure is among the most valuable IP any modern organization can have, because it defines the limit of what is possible for agents to do within that company.\" (22 Nov 2026)",
+        "LangChain (23 Nov 2026) describes a knowledge factory in which agents flag what is missing and a curator agent fixes it in the background."
+      ],
+      "angle": "Reframe the agent question for a CEO: you are not buying an agent, you are building a knowledge asset. Show who owns it, how it stays current and how you measure it.",
+      "refs": [
+        [
+          "Tomasz Tunguz: What Kind of Factory Will You Build?",
+          "https://tomtunguz.com/what-kind-of-factory-will-you-build/"
+        ],
+        [
+          "LangChain Blog: How to build a knowledge factory for AI agents",
+          "https://www.langchain.com/blog/knowledge-factory"
+        ]
+      ],
+      "fanout": [
+        "why do AI agents fail in enterprises",
+        "what is context engineering for AI agents",
+        "how to keep AI agent knowledge up to date",
+        "AI knowledge base for agents",
+        "software factory AI agents"
+      ],
+      "icp": {
+        "score": 8,
+        "role": "Founder",
+        "industry": "SaaS",
+        "service_page": "Agentic AI Engineering",
+        "funnel": "MOFU",
+        "region": "USA",
+        "why": "A Series A to C founder deciding how to roll out agents needs this framing before signing off on tooling."
+      }
+    },
+    {
+      "id": "t4",
+      "category": "Artificial Intelligence",
+      "priority": "Top pick",
+      "format": "Decode post + LinkedIn",
+      "title": "From deflection to orchestration: what banking AI should do when a customer calls",
+      "why": "US banks built chatbots to deflect calls; customers now punish lost context. The fix is orchestration across channels, a workflow automation problem.",
+      "facts": [
+        "26.0% of consumers cite the 'context tax', siloed channels failing to pass session data along, as their top operational grievance (The Financial Brand, 23 Nov 2026).",
+        "37.4% of consumers actively appreciate proactive fraud alerts and 31.7% are comfortable receiving automated security voice calls (The Financial Brand, 23 Nov 2026).",
+        "The Financial Brand (23 Nov 2026) argues banks need to move conversational AI strategies from deflection to orchestration."
+      ],
+      "angle": "Walk one disputed-charge case through a channel-to-channel handoff and show where session context breaks today and what an orchestration layer carries forward.",
+      "refs": [
+        [
+          "The Financial Brand: The Trust Paradox: Why the Next Era of Retail Banking Hinges on AI Orchestration",
+          "https://thefinancialbrand.com/news/customer-experience-banking/the-trust-paradox-why-the-next-era-of-retail-banking-hinges-on-ai-orchestration-200329"
+        ]
+      ],
+      "fanout": [
+        "AI orchestration in banking customer service",
+        "conversational AI vs orchestration",
+        "how to pass context between chatbot and agent",
+        "AI fraud alerts customer experience",
+        "banking AI customer service automation"
+      ],
+      "icp": {
+        "score": 8,
+        "role": "CTO",
+        "industry": "Fintech",
+        "service_page": "AI Workflow Automation",
+        "funnel": "BOFU",
+        "region": "USA",
+        "why": "A bank or fintech CTO scoping a CX automation project can act on this; it maps to a concrete workflow build."
+      }
+    },
+    {
+      "id": "t5",
+      "category": "Artificial Intelligence",
+      "priority": "Top pick",
+      "format": "Decode post + Reel",
+      "title": "Grade the chat, not just the answer: what this means for edtech product teams",
+      "why": "Educators want to see how students reason with AI, not only the final answer; edtech products that log and assess the conversation have an opening.",
+      "facts": [
+        "EdSurge (18 Nov 2026) reports on using AI to assess when students think through their answers and when they talk with chatbots.",
+        "The EdSurge episode frames a new classroom use for AI: grading the chat, not just the answer (18 Nov 2026)."
+      ],
+      "angle": "Product-first take for an edtech CPO: what a 'reasoning trail' feature needs (consented logging, rubric scoring with a teacher in the loop, privacy controls) and why it builds trust with US districts.",
+      "refs": [
+        [
+          "EdSurge: A New Classroom Use for Artificial Intelligence: Grade the Chat, Not Just the Answer",
+          "https://www.edsurge.com/news/a-new-classroom-use-for-artificial-intelligence-grade-the-chat-not-just-the-answer"
+        ]
+      ],
+      "fanout": [
+        "how to assess student use of AI",
+        "AI chat logs in classroom assessment",
+        "edtech generative AI features for teachers",
+        "student data privacy AI tools",
+        "how to build AI tutoring with teacher oversight"
+      ],
+      "icp": {
+        "score": 8,
+        "role": "Founder",
+        "industry": "Edtech",
+        "service_page": "Generative AI",
+        "funnel": "MOFU",
+        "region": "USA",
+        "why": "An edtech founder or CPO decides product roadmap; it points to a Generative AI build."
+      }
+    },
+    {
+      "id": "t6",
+      "category": "Security & Governance",
+      "priority": "Strong",
+      "format": "Decode post + LinkedIn",
+      "title": "Before AI agents touch production: sandboxing and access control in plain terms",
+      "why": "Agents now run code and call tools; security vendors and agent platforms are both publishing guidance on isolation and access control this week.",
+      "facts": [
+        "LangChain (18 Nov 2026) published guidance on choosing a secure sandbox for AI agents, covering filesystem isolation, network access, resource limits and microVMs.",
+        "Dark Reading (21 Nov 2026) reports on how security vendors are tackling access-control challenges for AI agents."
+      ],
+      "angle": "Translate it into four board-level questions a CTO should answer before any agent goes live: what can it read, what can it change, where does it run, and who approves.",
+      "refs": [
+        [
+          "LangChain Blog: How to Choose the Right Sandbox for AI Agents",
+          "https://www.langchain.com/blog/how-to-choose-the-right-sandbox-for-your-agent"
+        ],
+        [
+          "Dark Reading: How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
+          "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges"
+        ]
+      ],
+      "fanout": [
+        "how to secure AI agents in production",
+        "AI agent sandboxing",
+        "access control for AI agents",
+        "AI agent permissions best practices",
+        "AI agent security checklist"
+      ],
+      "icp": {
+        "score": 7,
+        "role": "CTO",
+        "industry": "SaaS",
+        "service_page": "AI Governance & Security Services",
+        "funnel": "BOFU",
+        "region": "USA",
+        "why": "A CTO signing off on agent rollout needs this checklist; it leads to an AI governance engagement."
+      }
+    },
+    {
+      "id": "t7",
+      "category": "Product Engineering",
+      "priority": "Strong",
+      "format": "Decode post + LinkedIn",
+      "title": "Is your codebase ready for AI coding agents? Start with architecture",
+      "why": "Engineering leaders are adding coding agents to teams; this week's QCon talks show the gains come from structure and process, not the tool alone.",
+      "facts": [
+        "InfoQ (23 Nov 2026): Agoda reduced API code review time by 64% with a modular architecture.",
+        "InfoQ reports from QCon San Francisco 2026 on Netflix retrofitting the software development lifecycle for AI coding agents (Nov 2026)."
+      ],
+      "angle": "For a VP Engineering: three readiness checks (module boundaries, test coverage on critical paths, review rules for agent changes) before buying more agent seats.",
+      "refs": [
+        [
+          "InfoQ: Agoda Reduces API Code Review Time by 64% with Modular Architecture",
+          "https://www.infoq.com/news/2026/11/agoda-modular-monolith-framework/"
+        ],
+        [
+          "InfoQ: Netflix at QConSF 2026: Retrofitting the SDLC for AI Coding Agents",
+          "https://www.infoq.com/news/2026/11/netflix-sdlc-ai-coding-agents/"
+        ]
+      ],
+      "fanout": [
+        "how to prepare a codebase for AI coding agents",
+        "modular monolith vs microservices for AI",
+        "AI coding agents in the SDLC",
+        "code review with AI agents",
+        "engineering process changes for AI coding tools"
+      ],
+      "icp": {
+        "score": 7,
+        "role": "VP Engineering",
+        "industry": "SaaS",
+        "service_page": "Web App Development",
+        "funnel": "BOFU",
+        "region": "USA",
+        "why": "A VP Engineering or CTO acts on readiness before scaling agents; maps to web app modernization work."
+      }
+    },
+    {
+      "id": "t8",
+      "category": "Artificial Intelligence",
+      "priority": "Strong",
+      "format": "Decode post",
+      "title": "Vendor-agnostic AI in radiology: what health systems should ask for",
+      "why": "Imaging vendors are moving AI into protocol management ahead of RSNA; health system CTOs need to know what 'vendor-agnostic' should mean in practice.",
+      "facts": [
+        "HIT Consultant (20 Nov 2026): GE HealthCare introduced the Imaging 360 AI assistant and vendor-agnostic AI-assisted protocoling ahead of RSNA 2026 to streamline CT and MR protocol management and save radiologist time."
+      ],
+      "angle": "Use it as a buying lens, not a product review: integration with the existing PACS and EHR, audit trail for every protocol change, and a clinician sign-off step.",
+      "refs": [
+        [
+          "HIT Consultant: GE HealthCare Unveils Imaging 360 AI Assistant and AI-Assisted Protocoling for RSNA 2026",
+          "https://hitconsultant.net/2026/11/20/ge-healthcare-introduces-imaging-360-ai-assistant-protocoling-rsna-2026/"
+        ]
+      ],
+      "fanout": [
+        "AI in radiology workflow",
+        "AI-assisted protocoling CT MRI",
+        "vendor-agnostic AI healthcare integration",
+        "how hospitals evaluate AI imaging tools",
+        "RSNA 2026 AI announcements"
+      ],
+      "icp": {
+        "score": 7,
+        "role": "CTO",
+        "industry": "Healthtech",
+        "service_page": "AI Workflow Automation",
+        "funnel": "BOFU",
+        "region": "USA",
+        "why": "A healthtech or health system CTO evaluating imaging AI acts on this; fits workflow automation."
+      }
+    },
+    {
+      "id": "t9",
+      "category": "Security & Governance",
+      "priority": "Strong",
+      "format": "LinkedIn + Decode post",
+      "title": "AI is finding vulnerabilities faster than teams patch them. What changes for your release process?",
+      "why": "Defensive AI scanning is now producing vulnerability counts at a scale most patch processes were not built for, while critical flaws keep getting exploited.",
+      "facts": [
+        "Anthropic (18 Nov 2026): partners in its Cyber Verification Program uncovered at least 129,000 verified software vulnerabilities between April and July 2026.",
+        "Anthropic (18 Nov 2026): more than 33,000 of the verified vulnerabilities have so far been rated critical or high severity.",
+        "The Hacker News (23 Nov 2026): attackers are exploiting CVE-2026-131914, a critical unpatched ASP.NET anti-CSRF library flaw with a CVSS score of 9.3."
+      ],
+      "angle": "Not another breach story: show a CTO how to fold AI scanning into the release gate with a triage owner and a patch SLA by severity.",
+      "refs": [
+        [
+          "Anthropic: Expanding the Cyber Verification Program",
+          "https://www.anthropic.com/news/cyber-verification-program"
+        ],
+        [
+          "The Hacker News: Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw",
+          "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html"
+        ]
+      ],
+      "fanout": [
+        "AI vulnerability scanning in CI/CD",
+        "how to prioritize vulnerabilities at scale",
+        "patch SLA by severity",
+        "AI for application security",
+        "secure release process for SaaS"
+      ],
+      "icp": {
+        "score": 7,
+        "role": "CTO",
+        "industry": "SaaS",
+        "service_page": "AI Governance & Security Services",
+        "funnel": "MOFU",
+        "region": "USA",
+        "why": "A CTO owns release risk; new angle on yesterday's exploit story with a process fix."
+      }
+    },
+    {
+      "id": "t10",
+      "category": "Artificial Intelligence",
+      "priority": "Strong",
+      "format": "LinkedIn + Decode post",
+      "title": "AI search is sending more buyers to financial sites. Is your content citable?",
+      "why": "Gen AI traffic to financial services sites is rising fast; fintech founders need content and structure that AI assistants cite.",
+      "facts": [
+        "The share of visits to financial services websites coming from generative AI platforms increased 158% year over year in Q1 2026, according to Adobe (cited by The Financial Brand, 18 Nov 2026).",
+        "Meltwater analyzed more than 8 million citations across eight major AI platforms and found earned and news media accounted for 37.6% of citations (cited by The Financial Brand, 18 Nov 2026)."
+      ],
+      "angle": "A founder-level take: proprietary data and clear structure beat volume. Tie it to how a fintech product team can expose trustworthy, machine-readable answers.",
+      "refs": [
+        [
+          "The Financial Brand: How AI Search is Changing the Value of Research for Financial Brands",
+          "https://thefinancialbrand.com/news/artificial-intelligence-banking/how-ai-search-is-changing-the-value-of-research-for-financial-brands-200745"
+        ]
+      ],
+      "fanout": [
+        "how to get cited by ChatGPT",
+        "AI search traffic financial services",
+        "generative engine optimization fintech",
+        "what sources do AI assistants cite",
+        "AI Overviews impact on fintech websites"
+      ],
+      "icp": {
+        "score": 7,
+        "role": "Founder",
+        "industry": "Fintech",
+        "service_page": "Generative AI",
+        "funnel": "TOFU",
+        "region": "USA",
+        "why": "A fintech founder cares about discovery; fills the TOFU slot with a US data point."
+      }
+    },
+    {
+      "id": "t11",
+      "category": "Artificial Intelligence",
+      "priority": "Good",
+      "format": "LinkedIn",
+      "title": "197 million Indian workers in routine jobs: what AI-era reskilling means for edtech",
+      "why": "A new report on AI and jobs in India sizes the reskilling need; Indian edtech founders can build for it.",
+      "facts": [
+        "Analytics India Magazine (24 Nov 2026): a report estimated 197 million Indian workers were employed in highly routine jobs where automation could eventually take over a large share of tasks.",
+        "The share of workers in highly routine occupations rose from below 28% in 2012 to above 32% in 2025 (Analytics India Magazine, 24 Nov 2026).",
+        "39.4% of workers under 25 were in highly routine occupations (Analytics India Magazine, 24 Nov 2026)."
+      ],
+      "angle": "For an India edtech founder: which product bets (skills assessment, AI tutors, employer-linked pathways) match the data, and what to build first.",
+      "refs": [
+        [
+          "Analytics India Magazine: How Will AI Change Jobs in India? The Roles at Risk and Those on the Rise",
+          "https://analyticsindiamag.com/ai-features/how-will-ai-change-jobs-in-india-the-skills-roles-and-workers-at-risk"
+        ]
+      ],
+      "fanout": [
+        "AI impact on jobs in India",
+        "reskilling for AI India",
+        "edtech opportunities AI jobs",
+        "which jobs are at risk from AI in India",
+        "AI skills courses India"
+      ],
+      "icp": {
+        "score": 5,
+        "role": "Founder",
+        "industry": "Edtech",
+        "service_page": "AI Strategy & Consulting",
+        "funnel": "TOFU",
+        "region": "India",
+        "why": "Secondary market; an edtech founder could act on it, but the service link is loose."
+      }
+    }
+  ]
+}
