@@ -6,7 +6,7 @@ name: Daily search & analytics pull
 
 on:
   schedule:
-    - cron: "15 2 * * *"   # engine:analytics (rewrite with: python3 setup/schedule.py)
+    - cron: "17 2 * * *"   # engine:analytics (rewrite with: python3 setup/schedule.py)
   workflow_dispatch:
 
 permissions:

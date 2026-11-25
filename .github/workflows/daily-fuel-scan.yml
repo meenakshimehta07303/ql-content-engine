@@ -5,7 +5,7 @@ name: Daily fuel scan
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # engine:scan (rewrite with: python3 setup/schedule.py)
+    - cron: "53 2 * * *"   # engine:scan (rewrite with: python3 setup/schedule.py)
   workflow_dispatch:
   push:
     branches: [main]
