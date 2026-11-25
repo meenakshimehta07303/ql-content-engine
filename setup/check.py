@@ -66,7 +66,7 @@ def main():
         health = os.path.join(ROOT, "scanner", "sources", "SOURCES.md")
         if os.path.exists(health):
             t = open(health).read()
-            red = t.count("🔴")
+            red = sum(l.count("🔴") for l in t.splitlines() if l.lstrip().startswith("|"))  # table rows only, not the status key
             add(1, "Source health", "warn" if red else "yes", f"{red} source(s) failing" if red else "all sources reachable",
                 "Open scanner/sources/SOURCES.md — remove or fix the 🔴 ones (docs/troubleshooting.md)" if red else "")
         a = os.path.join(ROOT, "seo-audit", "reports", "latest.json")
