@@ -4,9 +4,9 @@ name: Daily topic list (Claude API)
 # Needs: secret ANTHROPIC_API_KEY. Optional variables CLAUDE_MODEL, TOPIC_WEB_SEARCH (set 0 to disable web search).
 # Skips quietly until the secret is set. Runs after the scan and before the email.
 
+# Daily schedule turned off: the topic list is built by the Claude scheduled task at 09:17 IST.
+# Can still be run by hand from the Actions tab.
 on:
-  schedule:
-    - cron: "47 3 * * *"   # engine:topic_list (rewrite with: python3 setup/schedule.py)
   workflow_dispatch:
 
 permissions:
