@@ -3,7 +3,7 @@
 Every source, grouped by category: what it's for and how it did on the last run.
 This file is rewritten automatically after each run. To add or remove a source, edit `sources.json` in this folder.
 
-**Last run:** 2026-11-26 11:33 UTC · **Scanned automatically:** 39 of 40 working · **Check manually:** 11
+**Last run:** 2026-11-27 03:48 UTC · **Scanned automatically:** 39 of 40 working · **Check manually:** 11
 
 ## Artificial Intelligence
 
@@ -12,19 +12,19 @@ This file is rewritten automatically after each run. To add or remove a source, 
 | 1 | [OpenAI News](https://openai.com/news/) | Model and platform launches (primary source) | 🟢 working | 1430 | 2026-11-24 | 0 |
 | 2 | [Anthropic News](https://www.anthropic.com/news) | Claude, agents and MCP launches (primary source) | 🟢 working | 279 | 2026-11-20 | 0 |
 | 3 | [Google DeepMind Blog](https://deepmind.google/blog/) | Gemini and research releases (primary source) | 🟢 working | 100 | 2026-11-24 | 0 |
-| 4 | [Hugging Face Blog](https://huggingface.co/blog) | Open models, fine-tuning and inference | 🟢 working | 917 | 2026-11-26 | 1 |
+| 4 | [Hugging Face Blog](https://huggingface.co/blog) | Open models, fine-tuning and inference | 🟢 working | 918 | 2026-11-26 | 2 |
 | 5 | [LangChain Blog](https://blog.langchain.com/) | Agents, RAG and LLM app engineering | 🟢 working | 100 | 2026-11-26 | 0 |
-| 6 | [Simon Willison](https://simonwillison.net/) | Hands-on LLM engineering and prompt injection | 🟢 working | 30 | 2026-11-26 | 3 |
-| 7 | [Latent Space](https://www.latent.space/) | AI engineering practice and interviews | 🟢 working | 20 | 2026-11-25 | 0 |
-| 8 | [The Decoder](https://the-decoder.com/) | Daily AI news with business context | 🟢 working | 10 | 2026-11-26 | 2 |
-| 9 | [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/) | AI funding, launches and enterprise deals | 🟢 working | 20 | 2026-11-25 | 0 |
+| 6 | [Simon Willison](https://simonwillison.net/) | Hands-on LLM engineering and prompt injection | 🟢 working | 30 | 2026-11-26 | 2 |
+| 7 | [Latent Space](https://www.latent.space/) | AI engineering practice and interviews | 🟢 working | 20 | 2026-11-26 | 1 |
+| 8 | [The Decoder](https://the-decoder.com/) | Daily AI news with business context | 🟢 working | 10 | 2026-11-26 | 4 |
+| 9 | [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/) | AI funding, launches and enterprise deals | 🟢 working | 20 | 2026-11-26 | 2 |
 
 ## Product Engineering
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-11-26 | 5 |
-| 11 | [The New Stack](https://thenewstack.io/) | Cloud-native, platform engineering and AI infra | 🟢 working | 26 | 2026-11-25 | 0 |
+| 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-11-26 | 1 |
+| 11 | [The New Stack](https://thenewstack.io/) | Cloud-native, platform engineering and AI infra | 🟢 working | 26 | 2026-11-26 | 4 |
 | 12 | [Martin Fowler](https://martinfowler.com/) | Architecture, modernization and refactoring | 🟢 working | 30 | 2026-11-20 | 0 |
 | 13 | [The Pragmatic Engineer](https://blog.pragmaticengineer.com/) | How engineering teams build and ship | 🟢 working | 15 | 2026-11-19 | 0 |
 | 14 | [The GitHub Blog](https://github.blog/) | AI-assisted development and DevOps | 🟢 working | 10 | 2026-11-25 | 0 |
@@ -40,7 +40,7 @@ This file is rewritten automatically after each run. To add or remove a source, 
 | 19 | [NIST News](https://www.nist.gov/news-events/news) | AI risk management and standards | 🟢 working · on-topic stories only | 6 | 2026-08-04 | 0 |
 | 20 | [IAPP](https://iapp.org/news/) | AI governance, privacy and regulation (EU AI Act, DPDP) (no public feed: open it yourself) | 📌 check manually (no feed) |  |  |  |
 | 21 | [Future of Privacy Forum](https://fpf.org/) | AI governance, privacy law and policy analysis | 🟢 working · on-topic stories only | 4 | 2026-11-12 | 0 |
-| 22 | [The Hacker News](https://thehackernews.com/) | Security news incl. AI-driven attacks | 🟢 working · on-topic stories only | 11 | 2026-11-25 | 0 |
+| 22 | [The Hacker News](https://thehackernews.com/) | Security news incl. AI-driven attacks | 🟢 working · on-topic stories only | 11 | 2026-11-27 | 1 |
 | 23 | [Dark Reading](https://www.darkreading.com/) | Enterprise security and AI risk | 🟢 working · on-topic stories only | 22 | 2026-11-25 | 0 |
 
 ## Communities
@@ -84,7 +84,7 @@ This file is rewritten automatically after each run. To add or remove a source, 
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 41 | [Finextra](https://www.finextra.com/) | Global fintech and banking technology news | 🟢 working · on-topic stories only | 16 | 2027-01-21 | 0 |
+| 41 | [Finextra](https://www.finextra.com/) | Global fintech and banking technology news | 🟢 working · on-topic stories only | 13 | 2027-01-21 | 2 |
 
 ## Industry: Edtech (USA)
 
@@ -117,8 +117,8 @@ This file is rewritten automatically after each run. To add or remove a source, 
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 49 | [Inc42](https://inc42.com/) | Indian startups: fintech, healthtech, edtech, SaaS | 🟢 working · on-topic stories only | 5 | 2026-11-26 | 2 |
-| 50 | [Analytics India Magazine](https://analyticsindiamag.com/) | AI adoption in Indian enterprises | 🟢 working | 50 | 2026-11-26 | 6 |
-| 51 | [MediaNama](https://www.medianama.com/) | Indian tech policy incl. DPDP and AI regulation | 🟢 working · on-topic stories only | 4 | 2026-11-26 | 3 |
+| 49 | [Inc42](https://inc42.com/) | Indian startups: fintech, healthtech, edtech, SaaS | 🟢 working · on-topic stories only | 4 | 2026-11-26 | 2 |
+| 50 | [Analytics India Magazine](https://analyticsindiamag.com/) | AI adoption in Indian enterprises | 🟢 working | 50 | 2026-11-26 | 3 |
+| 51 | [MediaNama](https://www.medianama.com/) | Indian tech policy incl. DPDP and AI regulation | 🟢 working · on-topic stories only | 3 | 2026-11-26 | 0 |
 
 **Status key:** 🟢 working · 🟡 reachable but no articles found (check the address or filter) · 🔴 failed (blocked, moved, or wrong address) · 📌 no feed, so open it yourself (dashboards, paid sites) · "AI stories only" = a general news site where only AI-related stories are kept
