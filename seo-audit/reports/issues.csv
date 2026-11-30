@@ -55,14 +55,12 @@ warning,Images missing alt text,https://quokkalabs.com/blog/how-to-build-agentic
 warning,Images missing alt text,https://quokkalabs.com/blog/how-to-hire-react-developers-a-step-by-step-guide-for-recruiters-2/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/how-unit-testing-is-different-from-integration-testing/ ,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/hyperautomation-the-key-to-digital-transformation/ ,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
-warning,Images missing alt text,https://quokkalabs.com/blog/importance-of-cloud-computing-and-iot-in-healthcare-and-life-sciences/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/mobile-app-automation-testing-in-production-environments/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/mobile-app-automation-testing-in-production-environments/ ,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/mobile-app-development-cost/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/mobile-app-development-tools/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/prevent-prompt-injection-llm/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/the-importance-of-written-communication-for-remote-engineering-teams/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
-warning,Images missing alt text,https://quokkalabs.com/blog/top-10-coolest-aws-tools-of-2023/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/top-10-enterprise-app-development-companies/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/blog/transforming-app-experiences-with-ai-and-ml/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
@@ -74,6 +72,7 @@ warning,Images missing alt text,https://quokkalabs.com/data-analytics-services,1
 warning,Images missing alt text,https://quokkalabs.com/design-services,15 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/enterprise-mobile-application-development-company,32 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/flutter-app-development,37 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
+warning,Images missing alt text,https://quokkalabs.com/glossary/,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/hire-talent,1 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/ios-app-development,11 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
 warning,Images missing alt text,https://quokkalabs.com/mobile-application-testing,10 image(s),"Describe each meaningful image in a short alt text; use alt="""" for decorative images."
@@ -113,7 +112,6 @@ warning,FAQ schema doesn't match the page,https://quokkalabs.com/blog/mobile-app
 warning,FAQ schema doesn't match the page,https://quokkalabs.com/blog/mobile-app-development-cost/,6 of 7 questions not on the page: What factors impact mobile app development costs the most?,"Make the schema list exactly the questions and answers shown on the page, word for word."
 warning,FAQ schema doesn't match the page,https://quokkalabs.com/blog/prevent-prompt-injection-llm/,4 of 4 questions not on the page: What is a prompt injection attack in LLMs?,"Make the schema list exactly the questions and answers shown on the page, word for word."
 warning,FAQ schema doesn't match the page,https://quokkalabs.com/blog/the-importance-of-written-communication-for-remote-engineering-teams/,4 of 4 questions not on the page: Why is written communication important for engineering teams?,"Make the schema list exactly the questions and answers shown on the page, word for word."
-warning,FAQ schema doesn't match the page,https://quokkalabs.com/blog/top-10-coolest-aws-tools-of-2023/,4 of 4 questions not on the page: What criteria were used to determine the coolest AWS tools for 2025?,"Make the schema list exactly the questions and answers shown on the page, word for word."
 warning,FAQ schema doesn't match the page,https://quokkalabs.com/blog/top-10-enterprise-app-development-companies/,8 of 10 questions not on the page: Can I hire app developers without opting for a full project engagement?,"Make the schema list exactly the questions and answers shown on the page, word for word."
 warning,FAQ schema doesn't match the page,https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa/,1 of 4 questions not on the page: Is Flutter used in big companies?,"Make the schema list exactly the questions and answers shown on the page, word for word."
 warning,FAQ schema doesn't match the page,https://quokkalabs.com/blog/web-app-development-languages/,6 of 6 questions not on the page: What are web app development languages?,"Make the schema list exactly the questions and answers shown on the page, word for word."
@@ -128,29 +126,29 @@ warning,FAQ schema doesn't match the page,https://quokkalabs.com/product-designi
 warning,FAQ schema doesn't match the page,https://quokkalabs.com/retail-app-development-company,5 of 10 questions not on the page: How long does retail app development typically take?,"Make the schema list exactly the questions and answers shown on the page, word for word."
 warning,FAQ schema doesn't match the page,https://quokkalabs.com/wireframe-design ,2 of 11 questions not on the page: Why are wireframe and interactive prototyping services important before developm,"Make the schema list exactly the questions and answers shown on the page, word for word."
 warning,Heavy images,https://quokkalabs.com/,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/ai-agent-workflow-automation-services,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/ai-app-development-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/agentic-ai-development-services,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 warning,Heavy images,https://quokkalabs.com/ai-compliance-and-audit-automation-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 warning,Heavy images,https://quokkalabs.com/ai-consulting-services,Sniper-ai-con.png 561 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 warning,Heavy images,https://quokkalabs.com/ai-development-services,Frame%201948757226-2.svg 464 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 warning,Heavy images,https://quokkalabs.com/ai-security-services,Frame%201948757226-2.svg 464 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/ai-workflow-automation-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/application-modernization-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/application-security-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/ai-solutions/enterprise-ai-chatbot,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/application-security-services ,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 warning,Heavy images,https://quokkalabs.com/artificial-intelligence-machine-learning-services,Frame%201948757226-2.svg 464 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/cloud-computing-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/cybersecurity-consultation-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/data-engineering-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/education-app-development,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/blockchain-development-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/cloud-security-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/cybersecurity-services,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/digital-transformation-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/enterprise-ai-agent-development-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/enterprise-ai-consulting-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 warning,Heavy images,https://quokkalabs.com/enterprise-mobile-application-development-company,Frame%201948757226-2.svg 464 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/fintech-software-development-company,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 warning,Heavy images,https://quokkalabs.com/flutter-app-development,Frame%201948757226-2.svg 464 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/generative-ai-development-service,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/generative-ai-governance-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/grocery-delivery-app-development-company,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/llm-fine-tuning-services,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/mobile-app-development,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
-warning,Heavy images,https://quokkalabs.com/product-designing-services,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/food-delivery-app-development-company,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/generative-ai-governance-services,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/grocery-delivery-app-development-company,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/lifestyle-app-development,Awards.svg 770 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/multi-modal-agentic-ai-engineering-services,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/real-estate-app-development ,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
+warning,Heavy images,https://quokkalabs.com/wireframe-design ,Awards-2.svg 353 KB,Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 warning,Links with no text,https://quokkalabs.com/amazon-web-services,"6 link(s): quokkalabs.com/blog/top-flutter-app-developm, quokkalabs.com/google-cloud-services, quokkalabs.com/azure-cloud-services, quokkalabs.com/devops-service","Add descriptive text, or alt text on the linked image, or an aria-label for icon links."
 warning,Links with no text,https://quokkalabs.com/api-automation-testing,3 link(s): quokkalabs.com/blog/top-flutter-app-developm,"Add descriptive text, or alt text on the linked image, or an aria-label for icon links."
 warning,Links with no text,https://quokkalabs.com/azure-cloud-services,"6 link(s): quokkalabs.com/blog/top-flutter-app-developm, quokkalabs.com/amazon-web-services, quokkalabs.com/devops-services, quokkalabs.com/google-cloud-services","Add descriptive text, or alt text on the linked image, or an aria-label for icon links."
@@ -192,6 +190,7 @@ warning,Duplicate meta description,https://quokkalabs.com/product-engineering-se
 warning,Duplicate meta description,https://quokkalabs.com/social-media-app-development-company,shared by 2 pages,Write a unique description for each page.
 warning,Redirect chain,https://quokkalabs.com/blog,https://quokkalabs.com/blog → http://quokkalabs.com/blog/ → https://quokkalabs.com/blog/,Point links and the first redirect straight at the final URL.
 warning,Redirect chain,https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa,https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa → http://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa/ → https://quokkalabs.com/blog/top-flutter-app-develo,Point links and the first redirect straight at the final URL.
+warning,Redirect chain,https://quokkalabs.com/glossary,https://quokkalabs.com/glossary → http://quokkalabs.com/glossary/ → https://quokkalabs.com/glossary/,Point links and the first redirect straight at the final URL.
 warning,Missing meta description,https://quokkalabs.com/cancellation-and-refund-policy,,Write a specific 140–155 character description that answers why someone should click.
 warning,Missing meta description,https://quokkalabs.com/terms-and-conditions,,Write a specific 140–155 character description that answers why someone should click.
 warning,Page has no outgoing links,https://quokkalabs.com/cancellation-and-refund-policy,,Add links to related pages or the next step for the reader.
@@ -232,7 +231,7 @@ info,Images without width and height,https://quokkalabs.com/automotive-software-
 info,Images without width and height,https://quokkalabs.com/azure-cloud-services,58 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/big-data-service,58 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blockchain-development-services,44 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
-info,Images without width and height,https://quokkalabs.com/blog/,2569 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
+info,Images without width and height,https://quokkalabs.com/blog/,2583 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/a-comprehensive-guide-to-web-app-development/,40 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/agentic-ai-for-customer-support/,33 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/agentic-ai-readiness-assessment/,31 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
@@ -274,14 +273,12 @@ info,Images without width and height,https://quokkalabs.com/blog/how-to-build-ag
 info,Images without width and height,https://quokkalabs.com/blog/how-to-hire-react-developers-a-step-by-step-guide-for-recruiters-2/,33 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/how-unit-testing-is-different-from-integration-testing/ ,33 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/hyperautomation-the-key-to-digital-transformation/ ,34 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
-info,Images without width and height,https://quokkalabs.com/blog/importance-of-cloud-computing-and-iot-in-healthcare-and-life-sciences/,34 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/mobile-app-automation-testing-in-production-environments/,34 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/mobile-app-automation-testing-in-production-environments/ ,34 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/mobile-app-development-cost/,41 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/mobile-app-development-tools/,45 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/prevent-prompt-injection-llm/,33 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/the-importance-of-written-communication-for-remote-engineering-teams/,34 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
-info,Images without width and height,https://quokkalabs.com/blog/top-10-coolest-aws-tools-of-2023/,36 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/top-10-enterprise-app-development-companies/,33 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa/,37 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/blog/transforming-app-experiences-with-ai-and-ml/,33 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
@@ -316,6 +313,7 @@ info,Images without width and height,https://quokkalabs.com/food-delivery-app-de
 info,Images without width and height,https://quokkalabs.com/generative-ai-consulting-services,40 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/generative-ai-development-service,42 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/generative-ai-governance-services,40 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
+info,Images without width and height,https://quokkalabs.com/glossary/,8 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/google-cloud-services,81 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/grocery-delivery-app-development-company,53 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
 info,Images without width and height,https://quokkalabs.com/healthcare-app-development,57 image(s),Add width and height attributes (most CMSs do this automatically for images inserted through the editor).
@@ -432,6 +430,7 @@ info,Generic link text,https://quokkalabs.com/food-delivery-app-development-comp
 info,Generic link text,https://quokkalabs.com/generative-ai-consulting-services,13 link(s),"Rewrite the anchor to name the destination (""our pricing guide"", ""Google's March update notes"")."
 info,Generic link text,https://quokkalabs.com/generative-ai-development-service,13 link(s),"Rewrite the anchor to name the destination (""our pricing guide"", ""Google's March update notes"")."
 info,Generic link text,https://quokkalabs.com/generative-ai-governance-services,13 link(s),"Rewrite the anchor to name the destination (""our pricing guide"", ""Google's March update notes"")."
+info,Generic link text,https://quokkalabs.com/glossary/,340 link(s),"Rewrite the anchor to name the destination (""our pricing guide"", ""Google's March update notes"")."
 info,Generic link text,https://quokkalabs.com/google-cloud-services,3 link(s),"Rewrite the anchor to name the destination (""our pricing guide"", ""Google's March update notes"")."
 info,Generic link text,https://quokkalabs.com/grocery-delivery-app-development-company,6 link(s),"Rewrite the anchor to name the destination (""our pricing guide"", ""Google's March update notes"")."
 info,Generic link text,https://quokkalabs.com/healthcare-app-development,6 link(s),"Rewrite the anchor to name the destination (""our pricing guide"", ""Google's March update notes"")."
@@ -504,12 +503,10 @@ info,Title too long,https://quokkalabs.com/blog/generative-ai-security/,76 chars
 info,Title too long,https://quokkalabs.com/blog/guide-to-develop-a-mobile-application/,66 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/blog/hire-skilled-agentic-ai-developers/,64 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/blog/how-ai-ml-can-transform-the-mobile-app-development-industry/,62 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
-info,Title too long,https://quokkalabs.com/blog/importance-of-cloud-computing-and-iot-in-healthcare-and-life-sciences/,65 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/blog/mobile-app-automation-testing-in-production-environments/,74 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/blog/mobile-app-automation-testing-in-production-environments/ ,74 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/blog/mobile-app-development-tools/,63 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/blog/the-importance-of-written-communication-for-remote-engineering-teams/,66 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
-info,Title too long,https://quokkalabs.com/blog/top-10-coolest-aws-tools-of-2023/,65 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/blog/top-10-enterprise-app-development-companies/,75 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/blog/transforming-app-experiences-with-ai-and-ml/,67 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/cloud-computing-services,62 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
@@ -523,6 +520,7 @@ info,Title too long,https://quokkalabs.com/enterprise-ai-consulting-services,62 
 info,Title too long,https://quokkalabs.com/fintech-software-development-company,63 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/fitness-app-development-company,63 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/flutter-app-development,63 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
+info,Title too long,https://quokkalabs.com/glossary/,62 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/healthcare-app-development,66 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/investors-clinic,66 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
 info,Title too long,https://quokkalabs.com/learnloft,74 chars,Shorten it to 60 characters or less; keep the keyword and the promise up front.
@@ -586,7 +584,6 @@ info,Heading levels skip,https://quokkalabs.com/blog/how-ai-native-product-engin
 info,Heading levels skip,https://quokkalabs.com/blog/how-to-build-agentic-ai-system/,H2 → H4,Use headings in order: H1 → H2 → H3.
 info,Heading levels skip,https://quokkalabs.com/blog/mobile-app-development-tools/,H1 → H3,Use headings in order: H1 → H2 → H3.
 info,Heading levels skip,https://quokkalabs.com/blog/prevent-prompt-injection-llm/,H2 → H4,Use headings in order: H1 → H2 → H3.
-info,Heading levels skip,https://quokkalabs.com/blog/top-10-coolest-aws-tools-of-2023/,H1 → H3,Use headings in order: H1 → H2 → H3.
 info,Heading levels skip,https://quokkalabs.com/business-intelligence,H2 → H4,Use headings in order: H1 → H2 → H3.
 info,Heading levels skip,https://quokkalabs.com/careers,H2 → H4,Use headings in order: H1 → H2 → H3.
 info,Heading levels skip,https://quokkalabs.com/contact-us,H1 → H3,Use headings in order: H1 → H2 → H3.
@@ -651,7 +648,6 @@ info,Meta description too long,https://quokkalabs.com/blog/hire-skilled-agentic-
 info,Meta description too long,https://quokkalabs.com/blog/how-ai-ml-can-transform-the-mobile-app-development-industry/,179 chars,Trim it to 140–155 characters.
 info,Meta description too long,https://quokkalabs.com/blog/how-to-hire-react-developers-a-step-by-step-guide-for-recruiters-2/,198 chars,Trim it to 140–155 characters.
 info,Meta description too long,https://quokkalabs.com/blog/how-unit-testing-is-different-from-integration-testing/ ,288 chars,Trim it to 140–155 characters.
-info,Meta description too long,https://quokkalabs.com/blog/importance-of-cloud-computing-and-iot-in-healthcare-and-life-sciences/,259 chars,Trim it to 140–155 characters.
 info,Meta description too long,https://quokkalabs.com/blog/mobile-app-automation-testing-in-production-environments/,175 chars,Trim it to 140–155 characters.
 info,Meta description too long,https://quokkalabs.com/blog/mobile-app-automation-testing-in-production-environments/ ,175 chars,Trim it to 140–155 characters.
 info,Meta description too long,https://quokkalabs.com/blog/mobile-app-development-cost/,167 chars,Trim it to 140–155 characters.
@@ -703,22 +699,23 @@ info,Canonicalized to another URL,https://quokkalabs.com/real-estate-app-develop
 info,Canonicalized to another URL,https://quokkalabs.com/web-application-design ,https://quokkalabs.com/web-application-design,"Fine for duplicates and parameter URLs. If this page should rank, make the canonical self-referencing."
 info,Canonicalized to another URL,https://quokkalabs.com/web-application-development ,https://quokkalabs.com/web-application-development,"Fine for duplicates and parameter URLs. If this page should rank, make the canonical self-referencing."
 info,Canonicalized to another URL,https://quokkalabs.com/wireframe-design ,https://quokkalabs.com/wireframe-design,"Fine for duplicates and parameter URLs. If this page should rank, make the canonical self-referencing."
-info,Internal links point at redirects,https://quokkalabs.com/blog,linked from 186 page(s) → https://quokkalabs.com/blog/,Update those links to the final URL so no redirect is needed.
+info,Internal links point at redirects,https://quokkalabs.com/blog,linked from 185 page(s) → https://quokkalabs.com/blog/,Update those links to the final URL so no redirect is needed.
 info,Internal links point at redirects,https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa,linked from 16 page(s) → https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa/,Update those links to the final URL so no redirect is needed.
 info,Internal links point at redirects,https://quokkalabs.com/contact-us.html,linked from 1 page(s) → https://quokkalabs.com/contact-us,Update those links to the final URL so no redirect is needed.
 info,Internal links point at redirects,https://quokkalabs.com/education-app-development.html,linked from 1 page(s) → https://quokkalabs.com/education-app-development,Update those links to the final URL so no redirect is needed.
+info,Internal links point at redirects,https://quokkalabs.com/glossary,linked from 130 page(s) → https://quokkalabs.com/glossary/,Update those links to the final URL so no redirect is needed.
 info,Internal links point at redirects,https://quokkalabs.com/hamta,linked from 6 page(s) → https://quokkalabs.com/quixy,Update those links to the final URL so no redirect is needed.
 info,Internal links point at redirects,https://quokkalabs.com/healthcare-app-development.html,linked from 2 page(s) → https://quokkalabs.com/healthcare-app-development,Update those links to the final URL so no redirect is needed.
 info,Internal links point at redirects,https://quokkalabs.com/public-sector-industry-app-development.html,linked from 1 page(s) → https://quokkalabs.com/public-sector-industry-app-development,Update those links to the final URL so no redirect is needed.
+info,Missing Open Graph tags,https://quokkalabs.com/,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
+info,Missing Open Graph tags,https://quokkalabs.com/cancellation-and-refund-policy,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
+info,Missing Open Graph tags,https://quokkalabs.com/glossary/,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
+info,Missing Open Graph tags,https://quokkalabs.com/terms-and-conditions,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
+info,Missing Open Graph tags,https://quokkalabs.com/writeeasy-ai-writing-assistant,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
 info,Article schema without dates,https://quokkalabs.com/blog/best-tech-stack-for-web-app/,,Add datePublished and dateModified to the Article/BlogPosting schema (and show 'Last updated' on the page).
 info,Article schema without dates,https://quokkalabs.com/blog/how-ai-native-product-engineering-changes-software-delivery/,,Add datePublished and dateModified to the Article/BlogPosting schema (and show 'Last updated' on the page).
 info,Article schema without dates,https://quokkalabs.com/blog/top-10-enterprise-app-development-companies/,,Add datePublished and dateModified to the Article/BlogPosting schema (and show 'Last updated' on the page).
 info,Article schema without dates,https://quokkalabs.com/blog/web-app-development-languages/,,Add datePublished and dateModified to the Article/BlogPosting schema (and show 'Last updated' on the page).
 info,Article schema without dates,https://quokkalabs.com/blog/what-an-ai-native-development-team-actually-builds/,,Add datePublished and dateModified to the Article/BlogPosting schema (and show 'Last updated' on the page).
-info,Missing Open Graph tags,https://quokkalabs.com/,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
-info,Missing Open Graph tags,https://quokkalabs.com/cancellation-and-refund-policy,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
-info,Missing Open Graph tags,https://quokkalabs.com/terms-and-conditions,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
-info,Missing Open Graph tags,https://quokkalabs.com/writeeasy-ai-writing-assistant,,"Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default)."
 info,No structured data,https://quokkalabs.com/cancellation-and-refund-policy,,"Add Article/BlogPosting (posts), Organization or Person (home/about), Product, FAQPage or BreadcrumbList as fits the page."
 info,No structured data,https://quokkalabs.com/terms-and-conditions,,"Add Article/BlogPosting (posts), Organization or Person (home/about), Product, FAQPage or BreadcrumbList as fits the page."
-info,Slow server response,https://quokkalabs.com/blog/,2004 ms,"Turn on page caching (or a CDN), check slow plugins or database queries, and re-test."

@@ -1,6 +1,8 @@
-# quokkalabs.com — SEO & AI-search audit, 2026-11-24
+# quokkalabs.com — SEO & AI-search audit, 2026-11-30
 
 **Score: 72/100 (C)** · 200 pages crawled (stopped at the page limit — raise --max-pages for a full crawl) · 513 URLs in the sitemap
+
+**Since the last audit (2026-11-24):** score 72 → 72 · fixed: Slow server response
 
 ## Who can read your site
 
@@ -12,8 +14,8 @@
 ## Fix these first
 
 1. **Broken internal link** (critical, 5 page(s)) — Update or remove the link on each linking page listed (see pages.csv), or redirect the dead URL.
-2. **Images missing alt text** (warning, 75 page(s)) — Describe each meaningful image in a short alt text; use alt="" for decorative images.
-3. **FAQ schema doesn't match the page** (warning, 48 page(s)) — Make the schema list exactly the questions and answers shown on the page, word for word.
+2. **Images missing alt text** (warning, 74 page(s)) — Describe each meaningful image in a short alt text; use alt="" for decorative images.
+3. **FAQ schema doesn't match the page** (warning, 47 page(s)) — Make the schema list exactly the questions and answers shown on the page, word for word.
 4. **Heavy images** (warning, 24 page(s)) — Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 5. **Links with no text** (warning, 23 page(s)) — Add descriptive text, or alt text on the linked image, or an aria-label for icon links.
 
@@ -33,7 +35,7 @@
 
 ## Warnings
 
-### Images missing alt text — 75 page(s)
+### Images missing alt text — 74 page(s)
 
 **Why it matters:** Images without alt text are invisible to screen readers and image search.
 
@@ -49,9 +51,9 @@
 - https://quokkalabs.com/android-app-development — 11 image(s)
 - https://quokkalabs.com/artificial-intelligence-machine-learning-services — 181 image(s)
 - https://quokkalabs.com/blog/ — 1 image(s)
-- … and 65 more (see issues.csv)
+- … and 64 more (see issues.csv)
 
-### FAQ schema doesn't match the page — 48 page(s)
+### FAQ schema doesn't match the page — 47 page(s)
 
 **Why it matters:** FAQPage schema includes questions that aren't visible on the page. Google's guidelines require marked-up content to be visible.
 
@@ -67,7 +69,7 @@
 - https://quokkalabs.com/android-app-development — 9 of 14 questions not on the page: Which tools and technologies are used for Android app development?
 - https://quokkalabs.com/application-modernization-services — 1 of 10 questions not on the page: What differentiates application modernization companies for enterprises?
 - https://quokkalabs.com/blockchain-development-services — 7 of 7 questions not on the page: What should startups consider before choosing an AI mobile app development compa
-- … and 38 more (see issues.csv)
+- … and 37 more (see issues.csv)
 
 ### Heavy images — 24 page(s)
 
@@ -76,15 +78,15 @@
 **How to fix:** Resize to the display size and serve WebP or AVIF (an image-optimisation plugin or CDN does both).
 
 - https://quokkalabs.com/ — Awards.svg 770 KB
-- https://quokkalabs.com/ai-agent-workflow-automation-services — Awards-2.svg 353 KB
-- https://quokkalabs.com/ai-app-development-services — Awards.svg 770 KB
+- https://quokkalabs.com/agentic-ai-development-services — Awards-2.svg 353 KB
 - https://quokkalabs.com/ai-compliance-and-audit-automation-services — Awards.svg 770 KB
 - https://quokkalabs.com/ai-consulting-services — Sniper-ai-con.png 561 KB
 - https://quokkalabs.com/ai-development-services — Frame%201948757226-2.svg 464 KB
 - https://quokkalabs.com/ai-security-services — Frame%201948757226-2.svg 464 KB
-- https://quokkalabs.com/ai-workflow-automation-services — Awards.svg 770 KB
-- https://quokkalabs.com/application-modernization-services — Awards.svg 770 KB
-- https://quokkalabs.com/application-security-services — Awards.svg 770 KB
+- https://quokkalabs.com/ai-solutions/enterprise-ai-chatbot — Awards-2.svg 353 KB
+- https://quokkalabs.com/application-security-services  — Awards.svg 770 KB
+- https://quokkalabs.com/artificial-intelligence-machine-learning-services — Frame%201948757226-2.svg 464 KB
+- https://quokkalabs.com/blockchain-development-services — Awards.svg 770 KB
 - … and 14 more (see issues.csv)
 
 ### Links with no text — 23 page(s)
@@ -142,7 +144,7 @@
 - https://quokkalabs.com/product-engineering-services — shared by 2 pages
 - https://quokkalabs.com/social-media-app-development-company — shared by 2 pages
 
-### Redirect chain — 2 page(s)
+### Redirect chain — 3 page(s)
 
 **Why it matters:** Reaching this URL takes more than one redirect hop. Each hop slows users and leaks crawl budget.
 
@@ -150,6 +152,7 @@
 
 - https://quokkalabs.com/blog — https://quokkalabs.com/blog → http://quokkalabs.com/blog/ → https://quokkalabs.com/blog/
 - https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa — https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa → http://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa/ → https://quokkalabs.com/blog/top-flutter-app-develo
+- https://quokkalabs.com/glossary — https://quokkalabs.com/glossary → http://quokkalabs.com/glossary/ → https://quokkalabs.com/glossary/
 
 ### Missing meta description — 2 page(s)
 
@@ -171,7 +174,7 @@
 
 ## Notes
 
-### Images without width and height — 186 page(s)
+### Images without width and height — 185 page(s)
 
 **Why it matters:** Images with no width/height attributes make the page jump as they load (layout shift, a Core Web Vitals metric).
 
@@ -187,7 +190,7 @@
 - https://quokkalabs.com/ai-app-development-services — 38 image(s)
 - https://quokkalabs.com/ai-business-process-automation-services — 38 image(s)
 - https://quokkalabs.com/ai-chatbot-development-company — 40 image(s)
-- … and 176 more (see issues.csv)
+- … and 175 more (see issues.csv)
 
 ### AI training crawlers are blocked — site-wide
 
@@ -197,7 +200,7 @@
 
 - CCBot
 
-### Generic link text — 92 page(s)
+### Generic link text — 93 page(s)
 
 **Why it matters:** Links say 'click here', 'read more' or 'learn more'. Descriptive anchors tell readers and search engines what's behind the link.
 
@@ -213,9 +216,9 @@
 - https://quokkalabs.com/ai-chatbot-development-company — 13 link(s)
 - https://quokkalabs.com/ai-compliance-and-audit-automation-services — 13 link(s)
 - https://quokkalabs.com/ai-consulting-services — 13 link(s)
-- … and 82 more (see issues.csv)
+- … and 83 more (see issues.csv)
 
-### Title too long — 74 page(s)
+### Title too long — 73 page(s)
 
 **Why it matters:** The title is over 60 characters and will be cut off in results.
 
@@ -231,9 +234,9 @@
 - https://quokkalabs.com/big-data-service — 69 chars
 - https://quokkalabs.com/blog/ai-adoption-roadmap/ — 63 chars
 - https://quokkalabs.com/blog/ai-automation-business-use-cases-examples/ — 62 chars
-- … and 64 more (see issues.csv)
+- … and 63 more (see issues.csv)
 
-### Heading levels skip — 69 page(s)
+### Heading levels skip — 68 page(s)
 
 **Why it matters:** Headings jump a level (for example H2 straight to H4), which confuses screen readers and outline-based extraction.
 
@@ -249,9 +252,9 @@
 - https://quokkalabs.com/ar-vr-development — H2 → H6
 - https://quokkalabs.com/artificial-intelligence-machine-learning-services — H1 → H4
 - https://quokkalabs.com/azure-cloud-services — H2 → H4
-- … and 59 more (see issues.csv)
+- … and 58 more (see issues.csv)
 
-### Meta description too long — 68 page(s)
+### Meta description too long — 67 page(s)
 
 **Why it matters:** Over 160 characters; it will be cut off.
 
@@ -267,7 +270,7 @@
 - https://quokkalabs.com/ai-solutions/enterprise-ai-security-and-governance — 161 chars
 - https://quokkalabs.com/ai-workflow-automation-consulting-services — 172 chars
 - https://quokkalabs.com/amazon-web-services — 168 chars
-- … and 58 more (see issues.csv)
+- … and 57 more (see issues.csv)
 
 ### Canonicalized to another URL — 17 page(s)
 
@@ -287,19 +290,32 @@
 - https://quokkalabs.com/learnloft  — https://quokkalabs.com/learnloft
 - … and 7 more (see issues.csv)
 
-### Internal links point at redirects — 7 page(s)
+### Internal links point at redirects — 8 page(s)
 
 **Why it matters:** Some internal links go to a URL that redirects.
 
 **How to fix:** Update those links to the final URL so no redirect is needed.
 
-- https://quokkalabs.com/blog — linked from 186 page(s) → https://quokkalabs.com/blog/
+- https://quokkalabs.com/blog — linked from 185 page(s) → https://quokkalabs.com/blog/
 - https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa — linked from 16 page(s) → https://quokkalabs.com/blog/top-flutter-app-development-companies-in-usa/
 - https://quokkalabs.com/contact-us.html — linked from 1 page(s) → https://quokkalabs.com/contact-us
 - https://quokkalabs.com/education-app-development.html — linked from 1 page(s) → https://quokkalabs.com/education-app-development
+- https://quokkalabs.com/glossary — linked from 130 page(s) → https://quokkalabs.com/glossary/
 - https://quokkalabs.com/hamta — linked from 6 page(s) → https://quokkalabs.com/quixy
 - https://quokkalabs.com/healthcare-app-development.html — linked from 2 page(s) → https://quokkalabs.com/healthcare-app-development
 - https://quokkalabs.com/public-sector-industry-app-development.html — linked from 1 page(s) → https://quokkalabs.com/public-sector-industry-app-development
+
+### Missing Open Graph tags — 5 page(s)
+
+**Why it matters:** No og:title or og:image, so links shared on LinkedIn, WhatsApp, X and Slack show a poor preview.
+
+**How to fix:** Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default).
+
+- https://quokkalabs.com/
+- https://quokkalabs.com/cancellation-and-refund-policy
+- https://quokkalabs.com/glossary/
+- https://quokkalabs.com/terms-and-conditions
+- https://quokkalabs.com/writeeasy-ai-writing-assistant
 
 ### Article schema without dates — 5 page(s)
 
@@ -313,17 +329,6 @@
 - https://quokkalabs.com/blog/web-app-development-languages/
 - https://quokkalabs.com/blog/what-an-ai-native-development-team-actually-builds/
 
-### Missing Open Graph tags — 4 page(s)
-
-**Why it matters:** No og:title or og:image, so links shared on LinkedIn, WhatsApp, X and Slack show a poor preview.
-
-**How to fix:** Set og:title, og:description and og:image (your SEO plugin does this; use brand/og-1200x630.png as the default).
-
-- https://quokkalabs.com/
-- https://quokkalabs.com/cancellation-and-refund-policy
-- https://quokkalabs.com/terms-and-conditions
-- https://quokkalabs.com/writeeasy-ai-writing-assistant
-
 ### No structured data — 2 page(s)
 
 **Why it matters:** The page has no JSON-LD schema. Schema helps search and AI systems understand what the page is and who wrote it.
@@ -332,14 +337,6 @@
 
 - https://quokkalabs.com/cancellation-and-refund-policy
 - https://quokkalabs.com/terms-and-conditions
-
-### Slow server response — 1 page(s)
-
-**Why it matters:** The server took longer than 1.5 seconds to return the HTML.
-
-**How to fix:** Turn on page caching (or a CDN), check slow plugins or database queries, and re-test.
-
-- https://quokkalabs.com/blog/ — 2004 ms
 
 ---
 _Built by seo-audit/audit.py (Content Engine). Issue set and thresholds adapted from OpenSEO (MIT). This checks the HTML your server returns (what most AI crawlers see); add --render to check JavaScript-rendered content. For backlinks, rankings and AI-visibility tracking, connect OpenSEO and use the `seo-audit` skill._
