@@ -3,34 +3,34 @@
 Every source, grouped by category: what it's for and how it did on the last run.
 This file is rewritten automatically after each run. To add or remove a source, edit `sources.json` in this folder.
 
-**Last run:** 2026-12-04 03:37 UTC · **Scanned automatically:** 40 of 40 working · **Check manually:** 11
+**Last run:** 2026-12-05 11:14 UTC · **Scanned automatically:** 40 of 40 working · **Check manually:** 11
 
 ## Artificial Intelligence
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 1 | [OpenAI News](https://openai.com/news/) | Model and platform launches (primary source) | 🟢 working | 1444 | 2026-12-03 | 6 |
-| 2 | [Anthropic News](https://www.anthropic.com/news) | Claude, agents and MCP launches (primary source) | 🟢 working | 280 | 2026-12-03 | 1 |
+| 1 | [OpenAI News](https://openai.com/news/) | Model and platform launches (primary source) | 🟢 working | 1446 | 2026-12-04 | 2 |
+| 2 | [Anthropic News](https://www.anthropic.com/news) | Claude, agents and MCP launches (primary source) | 🟢 working | 280 | 2026-12-04 | 0 |
 | 3 | [Google DeepMind Blog](https://deepmind.google/blog/) | Gemini and research releases (primary source) | 🟢 working | 100 | 2026-12-01 | 0 |
-| 4 | [Hugging Face Blog](https://huggingface.co/blog) | Open models, fine-tuning and inference | 🟢 working | 927 | 2026-12-04 | 4 |
-| 5 | [LangChain Blog](https://blog.langchain.com/) | Agents, RAG and LLM app engineering | 🟢 working | 100 | 2026-12-03 | 1 |
-| 6 | [Simon Willison](https://simonwillison.net/) | Hands-on LLM engineering and prompt injection | 🟢 working | 30 | 2026-12-03 | 3 |
-| 7 | [Latent Space](https://www.latent.space/) | AI engineering practice and interviews | 🟢 working | 20 | 2026-12-03 | 2 |
-| 8 | [The Decoder](https://the-decoder.com/) | Daily AI news with business context | 🟢 working | 10 | 2026-12-03 | 7 |
-| 9 | [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/) | AI funding, launches and enterprise deals | 🟢 working | 20 | 2026-12-04 | 12 |
+| 4 | [Hugging Face Blog](https://huggingface.co/blog) | Open models, fine-tuning and inference | 🟢 working | 928 | 2026-12-04 | 1 |
+| 5 | [LangChain Blog](https://blog.langchain.com/) | Agents, RAG and LLM app engineering | 🟢 working | 100 | 2026-12-04 | 0 |
+| 6 | [Simon Willison](https://simonwillison.net/) | Hands-on LLM engineering and prompt injection | 🟢 working | 30 | 2026-12-05 | 4 |
+| 7 | [Latent Space](https://www.latent.space/) | AI engineering practice and interviews | 🟢 working | 20 | 2026-12-05 | 5 |
+| 8 | [The Decoder](https://the-decoder.com/) | Daily AI news with business context | 🟢 working | 10 | 2026-12-05 | 10 |
+| 9 | [TechCrunch AI](https://techcrunch.com/category/artificial-intelligence/) | AI funding, launches and enterprise deals | 🟢 working | 20 | 2026-12-05 | 6 |
 
 ## Product Engineering
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-12-03 | 4 |
-| 11 | [The New Stack](https://thenewstack.io/) | Cloud-native, platform engineering and AI infra | 🟢 working | 26 | 2026-12-03 | 9 |
+| 10 | [InfoQ](https://www.infoq.com/) | Software architecture and engineering practice | 🟢 working | 15 | 2026-12-05 | 7 |
+| 11 | [The New Stack](https://thenewstack.io/) | Cloud-native, platform engineering and AI infra | 🟢 working | 26 | 2026-12-04 | 8 |
 | 12 | [Martin Fowler](https://martinfowler.com/) | Architecture, modernization and refactoring | 🟢 working | 30 | 2026-11-20 | 0 |
-| 13 | [The Pragmatic Engineer](https://blog.pragmaticengineer.com/) | How engineering teams build and ship | 🟢 working | 15 | 2026-12-03 | 1 |
+| 13 | [The Pragmatic Engineer](https://blog.pragmaticengineer.com/) | How engineering teams build and ship | 🟢 working | 15 | 2026-12-03 | 0 |
 | 14 | [The GitHub Blog](https://github.blog/) | AI-assisted development and DevOps | 🟢 working | 10 | 2026-12-02 | 0 |
 | 15 | [AWS News Blog](https://aws.amazon.com/blogs/aws/) | AWS cloud and AI service launches | 🟢 working | 20 | 2026-12-02 | 0 |
-| 16 | [Google Cloud Blog](https://cloud.google.com/blog) | Google Cloud, Vertex AI and data platform news | 🟢 working | 20 | 2026-12-03 | 4 |
-| 17 | [Microsoft Azure Blog](https://azure.microsoft.com/en-us/blog/) | Azure cloud and Azure AI launches | 🟢 working | 10 | 2026-11-17 | 0 |
+| 16 | [Google Cloud Blog](https://cloud.google.com/blog) | Google Cloud, Vertex AI and data platform news | 🟢 working | 20 | 2026-12-04 | 6 |
+| 17 | [Microsoft Azure Blog](https://azure.microsoft.com/en-us/blog/) | Azure cloud and Azure AI launches | 🟢 working | 10 | 2026-12-02 | 0 |
 
 ## Security & Governance
 
@@ -40,8 +40,8 @@ This file is rewritten automatically after each run. To add or remove a source, 
 | 19 | [NIST News](https://www.nist.gov/news-events/news) | AI risk management and standards | 🟢 working · on-topic stories only | 5 | 2026-08-04 | 0 |
 | 20 | [IAPP](https://iapp.org/news/) | AI governance, privacy and regulation (EU AI Act, DPDP) (no public feed: open it yourself) | 📌 check manually (no feed) |  |  |  |
 | 21 | [Future of Privacy Forum](https://fpf.org/) | AI governance, privacy law and policy analysis | 🟢 working · on-topic stories only | 3 | 2026-11-12 | 0 |
-| 22 | [The Hacker News](https://thehackernews.com/) | Security news incl. AI-driven attacks | 🟢 working · on-topic stories only | 18 | 2026-12-03 | 5 |
-| 23 | [Dark Reading](https://www.darkreading.com/) | Enterprise security and AI risk | 🟢 working · on-topic stories only | 18 | 2026-12-03 | 1 |
+| 22 | [The Hacker News](https://thehackernews.com/) | Security news incl. AI-driven attacks | 🟢 working · on-topic stories only | 16 | 2026-12-04 | 1 |
+| 23 | [Dark Reading](https://www.darkreading.com/) | Enterprise security and AI risk | 🟢 working · on-topic stories only | 19 | 2026-12-04 | 3 |
 
 ## Communities
 
@@ -71,33 +71,33 @@ This file is rewritten automatically after each run. To add or remove a source, 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
 | 37 | [Healthcare IT News](https://www.healthcareitnews.com/) | AI and IT in US healthcare providers (blocks automated scans: open it yourself) | 📌 check manually (no feed) |  |  |  |
-| 38 | [HIT Consultant](https://hitconsultant.net/) | US health IT, digital health and AI news | 🟢 working · on-topic stories only | 7 | 2026-12-03 | 2 |
-| 39 | [Fierce Healthcare](https://www.fiercehealthcare.com/) | US health system and health tech news | 🟢 working · on-topic stories only | 2 |  | 2 |
+| 38 | [HIT Consultant](https://hitconsultant.net/) | US health IT, digital health and AI news | 🟢 working · on-topic stories only | 6 | 2026-12-04 | 2 |
+| 39 | [Fierce Healthcare](https://www.fiercehealthcare.com/) | US health system and health tech news | 🟢 working · on-topic stories only | 4 |  | 2 |
 
 ## Industry: Fintech (USA)
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 40 | [The Financial Brand](https://thefinancialbrand.com/) | AI and digital in US banking and fintech | 🟢 working · on-topic stories only | 299 | 2026-12-03 | 1 |
+| 40 | [The Financial Brand](https://thefinancialbrand.com/) | AI and digital in US banking and fintech | 🟢 working · on-topic stories only | 301 | 2026-12-04 | 2 |
 
 ## Industry: Fintech
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 41 | [Finextra](https://www.finextra.com/) | Global fintech and banking technology news | 🟢 working · on-topic stories only | 18 | 2027-01-28 | 7 |
+| 41 | [Finextra](https://www.finextra.com/) | Global fintech and banking technology news | 🟢 working · on-topic stories only | 16 | 2027-01-28 | 3 |
 
 ## Industry: Edtech (USA)
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 42 | [EdSurge](https://www.edsurge.com/) | Edtech and AI in US education | 🟢 working · on-topic stories only | 23 | 2026-12-03 | 1 |
+| 42 | [EdSurge](https://www.edsurge.com/) | Edtech and AI in US education | 🟢 working · on-topic stories only | 23 | 2026-12-03 | 0 |
 
 ## Industry: Real estate (USA)
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
 | 43 | [Propmodo](https://www.propmodo.com/) | Proptech and AI in commercial real estate | 🟢 working (no matching stories in the feed right now) · on-topic stories only | 0 |  | 0 |
-| 44 | [HousingWire](https://www.housingwire.com/) | US residential real estate and mortgage tech | 🟢 working · on-topic stories only | 3 | 2026-12-03 | 3 |
+| 44 | [HousingWire](https://www.housingwire.com/) | US residential real estate and mortgage tech | 🟢 working · on-topic stories only | 2 | 2026-12-04 | 2 |
 
 ## Industry: Event management
 
@@ -117,8 +117,8 @@ This file is rewritten automatically after each run. To add or remove a source, 
 
 | # | Source | Why it's here | Status | Articles listed | Newest article | New this run |
 |---|---|---|---|---|---|---|
-| 49 | [Inc42](https://inc42.com/) | Indian startups: fintech, healthtech, edtech, SaaS | 🟢 working · on-topic stories only | 6 | 2026-12-04 | 6 |
-| 50 | [Analytics India Magazine](https://analyticsindiamag.com/) | AI adoption in Indian enterprises | 🟢 working | 50 | 2026-12-03 | 12 |
-| 51 | [MediaNama](https://www.medianama.com/) | Indian tech policy incl. DPDP and AI regulation | 🟢 working · on-topic stories only | 1 | 2026-12-03 | 1 |
+| 49 | [Inc42](https://inc42.com/) | Indian startups: fintech, healthtech, edtech, SaaS | 🟢 working · on-topic stories only | 3 | 2026-12-04 | 1 |
+| 50 | [Analytics India Magazine](https://analyticsindiamag.com/) | AI adoption in Indian enterprises | 🟢 working | 50 | 2026-12-05 | 9 |
+| 51 | [MediaNama](https://www.medianama.com/) | Indian tech policy incl. DPDP and AI regulation | 🟢 working · on-topic stories only | 3 | 2026-12-04 | 3 |
 
 **Status key:** 🟢 working · 🟡 reachable but no articles found (check the address or filter) · 🔴 failed (blocked, moved, or wrong address) · 📌 no feed, so open it yourself (dashboards, paid sites) · "AI stories only" = a general news site where only AI-related stories are kept
